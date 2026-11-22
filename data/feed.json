@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T14:08:08.655Z",
+  "generatedAt": "2026-11-22T13:59:07.054Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "YellowLaborerMarket",
       "tags": [
-        "⭐ 473",
+        "⭐ 471",
         "Makefile"
       ],
       "min": null,
-      "stars": 473
+      "stars": 471
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "106xei1",
+      "type": "news",
+      "title": "Black Friday Deals Canada vs USA 2026: 7 Shocking Price Traps That Could Cost You More",
+      "desc": "Black Friday deals Canada vs USA&#160;may look like an easy contest. American retailers advertise extraordinary discounts, prices appear lower south of the border, and shoppers across Canada are tempted to order from the United States. But there is a problem: a US$179 product does not cost a Canadia",
+      "link": "https://imfounder.com/lifestyle/black-friday-deals-canada-vs-usa-2026/",
+      "date": "Sun, 22 Nov 2026 12:08:56 +0000",
+      "source": "IM Founder",
+      "author": "Many Mcglon",
+      "tags": [],
+      "min": 13
+    },
+    {
       "id": "1ad0px9",
       "type": "news",
       "title": "Thanksgiving 2026: 7 Shocking Ways to Beat Rising Costs on the Busiest Travel Week of the Year",
@@ -127,18 +139,6 @@
       "date": "Sat, 21 Nov 2026 13:17:04 +0000",
       "source": "IM Founder",
       "author": "Oliver Timbrell",
-      "tags": [],
-      "min": 11
-    },
-    {
-      "id": "12rsk9t",
-      "type": "news",
-      "title": "Tech and Entertainment News This Week: 15 Shocking, Record-Breaking Stories You Can&#8217;t Miss",
-      "desc": "Tech and entertainment news this week delivered a rare mix of record-setting finance, courtroom drama and pop-culture spectacle. Between November 13 and November 20, 2026, Anthropic completed the largest IPO on record, GTA 6 launched to near-perfect reviews, Nvidia reported earnings under an interim",
-      "link": "https://imfounder.com/science-tech/tech-and-entertainment-news-this-week/",
-      "date": "Fri, 20 Nov 2026 10:20:00 +0000",
-      "source": "IM Founder",
-      "author": "Neha Slatch",
       "tags": [],
       "min": 11
     },
@@ -152,11 +152,23 @@
       "source": "GitHub",
       "author": "weightcashiercupola",
       "tags": [
-        "⭐ 472",
+        "⭐ 470",
         "Makefile"
       ],
       "min": null,
-      "stars": 472
+      "stars": 470
+    },
+    {
+      "id": "12rsk9t",
+      "type": "news",
+      "title": "Tech and Entertainment News This Week: 15 Shocking, Record-Breaking Stories You Can&#8217;t Miss",
+      "desc": "Tech and entertainment news this week delivered a rare mix of record-setting finance, courtroom drama and pop-culture spectacle. Between November 13 and November 20, 2026, Anthropic completed the largest IPO on record, GTA 6 launched to near-perfect reviews, Nvidia reported earnings under an interim",
+      "link": "https://imfounder.com/science-tech/tech-and-entertainment-news-this-week/",
+      "date": "Fri, 20 Nov 2026 10:20:00 +0000",
+      "source": "IM Founder",
+      "author": "Neha Slatch",
+      "tags": [],
+      "min": 11
     },
     {
       "id": "gq8ncn",
@@ -210,6 +222,22 @@
       "min": 11
     },
     {
+      "id": "15zvp90",
+      "type": "github",
+      "title": "TypeTyrantScheme/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:04Z",
+      "source": "GitHub",
+      "author": "TypeTyrantScheme",
+      "tags": [
+        "⭐ 469",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 469
+    },
+    {
       "id": "1s7ywl",
       "type": "news",
       "title": "AI News November 2026: 7 Shocking Stories as Microsoft Crashes Worldwide, Nvidia’s CEO Quits and Anthropic Races to Wall Street",
@@ -231,41 +259,11 @@
       "source": "GitHub",
       "author": "WingDataVacuum",
       "tags": [
-        "⭐ 471",
+        "⭐ 469",
         "Makefile"
       ],
       "min": null,
-      "stars": 471
-    },
-    {
-      "id": "1bx3yli",
-      "type": "news",
-      "title": "THE QUIET BOOM: America&#8217;s Nonprofits Went All-In on AI. Their Funding Didn&#8217;t Follow.",
-      "desc": "AI adoption is accelerating across America&#8217;s nonprofit economy. But behind the productivity gains is a harder question: Who controls the technology keeping essential services running? While America argued about artificial intelligence, the nonprofit sector got to work. No billion-dollar launch",
-      "link": "https://imfounder.com/science-tech/ai/ai-adoption-in-nonprofits-america/",
-      "date": "Fri, 13 Nov 2026 14:31:51 +0000",
-      "source": "IM Founder",
-      "author": "Renée Tomato",
-      "tags": [
-        "transformers"
-      ],
-      "min": 12
-    },
-    {
-      "id": "15zvp90",
-      "type": "github",
-      "title": "TypeTyrantScheme/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
-      "source": "GitHub",
-      "author": "TypeTyrantScheme",
-      "tags": [
-        "⭐ 471",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 471
+      "stars": 469
     },
     {
       "id": "1q6xb1z",
@@ -277,11 +275,11 @@
       "source": "GitHub",
       "author": "WindGatorRise37",
       "tags": [
-        "⭐ 471",
+        "⭐ 469",
         "Makefile"
       ],
       "min": null,
-      "stars": 471
+      "stars": 469
     },
     {
       "id": "csmh99",
@@ -293,11 +291,11 @@
       "source": "GitHub",
       "author": "WireProvostPucker",
       "tags": [
-        "⭐ 471",
+        "⭐ 469",
         "Makefile"
       ],
       "min": null,
-      "stars": 471
+      "stars": 469
     },
     {
       "id": "k9yz1",
@@ -309,27 +307,27 @@
       "source": "GitHub",
       "author": "WyrmClimberManacle",
       "tags": [
-        "⭐ 471",
+        "⭐ 469",
         "Makefile"
       ],
       "min": null,
-      "stars": 471
+      "stars": 469
     },
     {
-      "id": "1qig5bl",
+      "id": "13tc3ak",
       "type": "github",
-      "title": "WestLocksmithSpout/Gemini-Config-Checker-",
+      "title": "WharfBoulderColander/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WestLocksmithSpout/Gemini-Config-Checker-",
+      "link": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
       "date": "2026-11-15T16:47:12Z",
       "source": "GitHub",
-      "author": "WestLocksmithSpout",
+      "author": "WharfBoulderColander",
       "tags": [
-        "⭐ 471",
-        "Go"
+        "⭐ 469",
+        "Makefile"
       ],
       "min": null,
-      "stars": 471
+      "stars": 469
     }
   ]
 }
