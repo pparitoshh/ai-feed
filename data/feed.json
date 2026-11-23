@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T13:59:07.054Z",
+  "generatedAt": "2026-11-23T17:16:37.824Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "YellowLaborerMarket",
       "tags": [
-        "⭐ 471",
+        "⭐ 468",
         "Makefile"
       ],
       "min": null,
-      "stars": 471
+      "stars": 468
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,20 @@
       "min": 30
     },
     {
+      "id": "1rqbq2r",
+      "type": "news",
+      "title": "Waabi and Wellness Monster: 2 Remarkable Canadian Startups Transforming AI and Healthy Food",
+      "desc": "Waabi and Wellness Monster operate in industries that could hardly be more different. One is developing artificial intelligence capable of driving massive commercial trucks without human intervention. The other is trying to change what children eat by challenging the conventional snack aisle. Yet bo",
+      "link": "https://imfounder.com/science-tech/ai/waabi-and-wellness-monster-canadian-startups/",
+      "date": "Mon, 23 Nov 2026 12:49:31 +0000",
+      "source": "IM Founder",
+      "author": "Neha Slatch",
+      "tags": [
+        "transformers"
+      ],
+      "min": 18
+    },
+    {
       "id": "106xei1",
       "type": "news",
       "title": "Black Friday Deals Canada vs USA 2026: 7 Shocking Price Traps That Could Cost You More",
@@ -131,6 +145,22 @@
       "min": 13
     },
     {
+      "id": "c9376m",
+      "type": "github",
+      "title": "weightcashiercupola/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:11Z",
+      "source": "GitHub",
+      "author": "weightcashiercupola",
+      "tags": [
+        "⭐ 466",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 466
+    },
+    {
       "id": "1ad0px9",
       "type": "news",
       "title": "Thanksgiving 2026: 7 Shocking Ways to Beat Rising Costs on the Busiest Travel Week of the Year",
@@ -141,22 +171,6 @@
       "author": "Oliver Timbrell",
       "tags": [],
       "min": 11
-    },
-    {
-      "id": "c9376m",
-      "type": "github",
-      "title": "weightcashiercupola/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:11Z",
-      "source": "GitHub",
-      "author": "weightcashiercupola",
-      "tags": [
-        "⭐ 470",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 470
     },
     {
       "id": "12rsk9t",
@@ -210,18 +224,6 @@
       "min": 11
     },
     {
-      "id": "1r38yuh",
-      "type": "news",
-      "title": "Apply for Jobs in December: 7 Important Reasons It&#8217;s the Smartest Move (and the AI Resume Method That Gets You Noticed)",
-      "desc": "If you are wondering whether to apply for jobs in December, you have probably heard the usual advice: wait until January. It sounds sensible. Offices empty out, calendars fill with holiday plans, and it feels as if every hiring manager has switched off their email. But that assumption is exactly wha",
-      "link": "https://imfounder.com/science-tech/ai/ai-prompts/apply-for-jobs-in-december/",
-      "date": "Mon, 16 Nov 2026 10:55:39 +0000",
-      "source": "IM Founder",
-      "author": "Neha Slatch",
-      "tags": [],
-      "min": 11
-    },
-    {
       "id": "15zvp90",
       "type": "github",
       "title": "TypeTyrantScheme/Gemini-Config-Checker-",
@@ -231,21 +233,21 @@
       "source": "GitHub",
       "author": "TypeTyrantScheme",
       "tags": [
-        "⭐ 469",
+        "⭐ 465",
         "Makefile"
       ],
       "min": null,
-      "stars": 469
+      "stars": 465
     },
     {
-      "id": "1s7ywl",
+      "id": "1r38yuh",
       "type": "news",
-      "title": "AI News November 2026: 7 Shocking Stories as Microsoft Crashes Worldwide, Nvidia’s CEO Quits and Anthropic Races to Wall Street",
-      "desc": "AI news November 2026 has one clear theme: the systems that run modern work are growing bigger, costlier and more fragile all at once. In under two weeks,&#160;Microsoft’s email and cloud services went dark for about 24 hours, Nvidia lost its co-founder as CEO, and Anthropic opened an IPO roadshow w",
-      "link": "https://imfounder.com/science-tech/ai/ai-news-november-2026/",
-      "date": "Sat, 14 Nov 2026 12:20:04 +0000",
+      "title": "Apply for Jobs in December: 7 Important Reasons It&#8217;s the Smartest Move (and the AI Resume Method That Gets You Noticed)",
+      "desc": "If you are wondering whether to apply for jobs in December, you have probably heard the usual advice: wait until January. It sounds sensible. Offices empty out, calendars fill with holiday plans, and it feels as if every hiring manager has switched off their email. But that assumption is exactly wha",
+      "link": "https://imfounder.com/science-tech/ai/ai-prompts/apply-for-jobs-in-december/",
+      "date": "Mon, 16 Nov 2026 10:55:39 +0000",
       "source": "IM Founder",
-      "author": "Taranjeet Slatch",
+      "author": "Neha Slatch",
       "tags": [],
       "min": 11
     },
@@ -259,11 +261,11 @@
       "source": "GitHub",
       "author": "WingDataVacuum",
       "tags": [
-        "⭐ 469",
+        "⭐ 465",
         "Makefile"
       ],
       "min": null,
-      "stars": 469
+      "stars": 465
     },
     {
       "id": "1q6xb1z",
@@ -275,11 +277,11 @@
       "source": "GitHub",
       "author": "WindGatorRise37",
       "tags": [
-        "⭐ 469",
+        "⭐ 465",
         "Makefile"
       ],
       "min": null,
-      "stars": 469
+      "stars": 465
     },
     {
       "id": "csmh99",
@@ -291,11 +293,11 @@
       "source": "GitHub",
       "author": "WireProvostPucker",
       "tags": [
-        "⭐ 469",
+        "⭐ 465",
         "Makefile"
       ],
       "min": null,
-      "stars": 469
+      "stars": 465
     },
     {
       "id": "k9yz1",
@@ -307,27 +309,27 @@
       "source": "GitHub",
       "author": "WyrmClimberManacle",
       "tags": [
-        "⭐ 469",
+        "⭐ 465",
         "Makefile"
       ],
       "min": null,
-      "stars": 469
+      "stars": 465
     },
     {
-      "id": "13tc3ak",
+      "id": "34vg6r",
       "type": "github",
-      "title": "WharfBoulderColander/Gemini-Config-Checker-",
+      "title": "WinnerSpecialist/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:12Z",
+      "link": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:17Z",
       "source": "GitHub",
-      "author": "WharfBoulderColander",
+      "author": "WinnerSpecialist",
       "tags": [
-        "⭐ 469",
+        "⭐ 465",
         "Makefile"
       ],
       "min": null,
-      "stars": 469
+      "stars": 465
     }
   ]
 }
