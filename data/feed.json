@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T17:16:37.824Z",
+  "generatedAt": "2026-11-24T16:55:29.564Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "YellowLaborerMarket",
       "tags": [
-        "⭐ 468",
+        "⭐ 466",
         "Makefile"
       ],
       "min": null,
-      "stars": 468
+      "stars": 466
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "j955pc",
+      "type": "news",
+      "title": "Jensen Huang Shock: 7 Explosive Reactions From Musk and Big Tech",
+      "desc": "Jensen Huang&#160;is once again the CEO of Nvidia, and the way it happened has stunned Silicon Valley. Nvidia&#8217;s board voted unanimously on November 23, 2026 to reinstate Jensen Huang as President, CEO and board director, effective immediately. Just eleven days earlier, on November 12, the comp",
+      "link": "https://imfounder.com/science-tech/jensen-huang-nvidia-elon-musk-tech-giants-reactions/",
+      "date": "Tue, 24 Nov 2026 10:00:00 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [],
+      "min": 9
+    },
+    {
       "id": "1rqbq2r",
       "type": "news",
       "title": "Waabi and Wellness Monster: 2 Remarkable Canadian Startups Transforming AI and Healthy Food",
@@ -133,6 +145,22 @@
       "min": 18
     },
     {
+      "id": "c9376m",
+      "type": "github",
+      "title": "weightcashiercupola/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:11Z",
+      "source": "GitHub",
+      "author": "weightcashiercupola",
+      "tags": [
+        "⭐ 464",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 464
+    },
+    {
       "id": "106xei1",
       "type": "news",
       "title": "Black Friday Deals Canada vs USA 2026: 7 Shocking Price Traps That Could Cost You More",
@@ -143,22 +171,6 @@
       "author": "Many Mcglon",
       "tags": [],
       "min": 13
-    },
-    {
-      "id": "c9376m",
-      "type": "github",
-      "title": "weightcashiercupola/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:11Z",
-      "source": "GitHub",
-      "author": "weightcashiercupola",
-      "tags": [
-        "⭐ 466",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 466
     },
     {
       "id": "1ad0px9",
@@ -209,6 +221,22 @@
       "min": 14
     },
     {
+      "id": "1s103qp",
+      "type": "github",
+      "title": "WingDataVacuum/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:17Z",
+      "source": "GitHub",
+      "author": "WingDataVacuum",
+      "tags": [
+        "⭐ 463",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 463
+    },
+    {
       "id": "19yv7yn",
       "type": "news",
       "title": "Reverse Engineer Anything: 7 amazing Truths Behind Matthew Berman’s Viral REA Tweet",
@@ -233,87 +261,11 @@
       "source": "GitHub",
       "author": "TypeTyrantScheme",
       "tags": [
-        "⭐ 465",
+        "⭐ 463",
         "Makefile"
       ],
       "min": null,
-      "stars": 465
-    },
-    {
-      "id": "1r38yuh",
-      "type": "news",
-      "title": "Apply for Jobs in December: 7 Important Reasons It&#8217;s the Smartest Move (and the AI Resume Method That Gets You Noticed)",
-      "desc": "If you are wondering whether to apply for jobs in December, you have probably heard the usual advice: wait until January. It sounds sensible. Offices empty out, calendars fill with holiday plans, and it feels as if every hiring manager has switched off their email. But that assumption is exactly wha",
-      "link": "https://imfounder.com/science-tech/ai/ai-prompts/apply-for-jobs-in-december/",
-      "date": "Mon, 16 Nov 2026 10:55:39 +0000",
-      "source": "IM Founder",
-      "author": "Neha Slatch",
-      "tags": [],
-      "min": 11
-    },
-    {
-      "id": "1s103qp",
-      "type": "github",
-      "title": "WingDataVacuum/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:17Z",
-      "source": "GitHub",
-      "author": "WingDataVacuum",
-      "tags": [
-        "⭐ 465",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 465
-    },
-    {
-      "id": "1q6xb1z",
-      "type": "github",
-      "title": "WindGatorRise37/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:17Z",
-      "source": "GitHub",
-      "author": "WindGatorRise37",
-      "tags": [
-        "⭐ 465",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 465
-    },
-    {
-      "id": "csmh99",
-      "type": "github",
-      "title": "WireProvostPucker/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:48:15Z",
-      "source": "GitHub",
-      "author": "WireProvostPucker",
-      "tags": [
-        "⭐ 465",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 465
-    },
-    {
-      "id": "k9yz1",
-      "type": "github",
-      "title": "WyrmClimberManacle/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WyrmClimberManacle/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:48:18Z",
-      "source": "GitHub",
-      "author": "WyrmClimberManacle",
-      "tags": [
-        "⭐ 465",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 465
+      "stars": 463
     },
     {
       "id": "34vg6r",
@@ -325,11 +277,59 @@
       "source": "GitHub",
       "author": "WinnerSpecialist",
       "tags": [
-        "⭐ 465",
+        "⭐ 463",
         "Makefile"
       ],
       "min": null,
-      "stars": 465
+      "stars": 463
+    },
+    {
+      "id": "13tc3ak",
+      "type": "github",
+      "title": "WharfBoulderColander/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:12Z",
+      "source": "GitHub",
+      "author": "WharfBoulderColander",
+      "tags": [
+        "⭐ 463",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 463
+    },
+    {
+      "id": "18ss48h",
+      "type": "github",
+      "title": "TurtleReside/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/TurtleReside/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:04Z",
+      "source": "GitHub",
+      "author": "TurtleReside",
+      "tags": [
+        "⭐ 463",
+        "Go"
+      ],
+      "min": null,
+      "stars": 463
+    },
+    {
+      "id": "1qig5bl",
+      "type": "github",
+      "title": "WestLocksmithSpout/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/WestLocksmithSpout/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:12Z",
+      "source": "GitHub",
+      "author": "WestLocksmithSpout",
+      "tags": [
+        "⭐ 463",
+        "Go"
+      ],
+      "min": null,
+      "stars": 463
     }
   ]
 }
