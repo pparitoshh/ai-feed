@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T16:44:50.024Z",
+  "generatedAt": "2026-11-26T16:18:18.792Z",
   "count": 24,
   "cards": [
     {
@@ -119,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "l14wf5",
+      "type": "news",
+      "title": "The AI Gold Rush Faces a Reality Check: 7 Brutal Truths Behind the Billion-Dollar Boom",
+      "desc": "The&#160;AI gold rush&#160;is entering its most consequential phase. After years of extraordinary investment, record-breaking valuations, technological breakthroughs and promises of unprecedented productivity, the artificial intelligence industry is confronting a fundamental question: Can AI generat",
+      "link": "https://imfounder.com/science-tech/ai/ai-gold-rush-reality-check/",
+      "date": "Thu, 26 Nov 2026 10:00:00 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [],
+      "min": 15
+    },
+    {
       "id": "e1844y",
       "type": "news",
       "title": "AI-Powered Finance: 7 Powerful Startup Ideas That Could Unlock the Next Billion-Dollar Opportunity",
@@ -131,18 +143,6 @@
         "agents"
       ],
       "min": 16
-    },
-    {
-      "id": "j955pc",
-      "type": "news",
-      "title": "Jensen Huang Shock: 7 Explosive Reactions From Musk and Big Tech",
-      "desc": "Jensen Huang&#160;is once again the CEO of Nvidia, and the way it happened has stunned Silicon Valley. Nvidia&#8217;s board voted unanimously on November 23, 2026 to reinstate Jensen Huang as President, CEO and board director, effective immediately. Just eleven days earlier, on November 12, the comp",
-      "link": "https://imfounder.com/science-tech/jensen-huang-nvidia-elon-musk-tech-giants-reactions/",
-      "date": "Tue, 24 Nov 2026 10:00:00 +0000",
-      "source": "IM Founder",
-      "author": "Taranjeet Slatch",
-      "tags": [],
-      "min": 9
     },
     {
       "id": "c9376m",
@@ -159,6 +159,18 @@
       ],
       "min": null,
       "stars": 452
+    },
+    {
+      "id": "j955pc",
+      "type": "news",
+      "title": "Jensen Huang Shock: 7 Explosive Reactions From Musk and Big Tech",
+      "desc": "Jensen Huang&#160;is once again the CEO of Nvidia, and the way it happened has stunned Silicon Valley. Nvidia&#8217;s board voted unanimously on November 23, 2026 to reinstate Jensen Huang as President, CEO and board director, effective immediately. Just eleven days earlier, on November 12, the comp",
+      "link": "https://imfounder.com/science-tech/jensen-huang-nvidia-elon-musk-tech-giants-reactions/",
+      "date": "Tue, 24 Nov 2026 10:00:00 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [],
+      "min": 9
     },
     {
       "id": "1rqbq2r",
@@ -211,18 +223,6 @@
       "min": 11
     },
     {
-      "id": "gq8ncn",
-      "type": "news",
-      "title": "GTA 6 Launch Day: The Billion-Dollar Sick Day, a Record-Tying 99 Score and the Entertainment Event Nobody Can Ignore",
-      "desc": "GTA 6 launch day hero image: empty office chair and controller under a neon Vice City–style sunset The GTA 6 launch is not behaving like a normal video game release. It is behaving like a public holiday nobody officially declared. Rockstar Games’ Grand Theft Auto VI unlocks today, Thursday, November",
-      "link": "https://imfounder.com/entertainment/gta-6-launch-sick-day-records/",
-      "date": "Thu, 19 Nov 2026 00:16:22 +0000",
-      "source": "IM Founder",
-      "author": "Many Mcglon",
-      "tags": [],
-      "min": 12
-    },
-    {
       "id": "1s103qp",
       "type": "github",
       "title": "WingDataVacuum/Gemini-Config-Checker-",
@@ -239,16 +239,16 @@
       "stars": 451
     },
     {
-      "id": "13vop9s",
+      "id": "gq8ncn",
       "type": "news",
-      "title": "The World’s Most Expensive Waterways",
-      "desc": "The Trillion-Dollar Food Pipeline — Part III In2026, disruptions across four maritime corridors exposed how the cost of moving food depends not only on distance, but on water, vessel design, insurance, contract terms and the ability to shift losses onto someone else. The Geography of Financial Risk ",
-      "link": "https://imfounder.com/entrepreneurship/business/global-food-shipping-risks-2026/",
-      "date": "Wed, 18 Nov 2026 12:11:45 +0000",
+      "title": "GTA 6 Launch Day: The Billion-Dollar Sick Day, a Record-Tying 99 Score and the Entertainment Event Nobody Can Ignore",
+      "desc": "GTA 6 launch day hero image: empty office chair and controller under a neon Vice City–style sunset The GTA 6 launch is not behaving like a normal video game release. It is behaving like a public holiday nobody officially declared. Rockstar Games’ Grand Theft Auto VI unlocks today, Thursday, November",
+      "link": "https://imfounder.com/entertainment/gta-6-launch-sick-day-records/",
+      "date": "Thu, 19 Nov 2026 00:16:22 +0000",
       "source": "IM Founder",
-      "author": "Renée Tomato",
+      "author": "Many Mcglon",
       "tags": [],
-      "min": 14
+      "min": 12
     },
     {
       "id": "15zvp90",
@@ -259,22 +259,6 @@
       "date": "2026-11-15T16:46:04Z",
       "source": "GitHub",
       "author": "TypeTyrantScheme",
-      "tags": [
-        "⭐ 451",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 451
-    },
-    {
-      "id": "34vg6r",
-      "type": "github",
-      "title": "WinnerSpecialist/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:17Z",
-      "source": "GitHub",
-      "author": "WinnerSpecialist",
       "tags": [
         "⭐ 451",
         "Makefile"
@@ -315,17 +299,33 @@
       "stars": 451
     },
     {
-      "id": "1q9a5a",
+      "id": "34vg6r",
       "type": "github",
-      "title": "VisionWormStudio/Gemini-Config-Checker-",
+      "title": "WinnerSpecialist/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/VisionWormStudio/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
+      "link": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:17Z",
       "source": "GitHub",
-      "author": "VisionWormStudio",
+      "author": "WinnerSpecialist",
       "tags": [
         "⭐ 451",
-        "Go"
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 451
+    },
+    {
+      "id": "k9yz1",
+      "type": "github",
+      "title": "WyrmClimberManacle/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/WyrmClimberManacle/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:48:18Z",
+      "source": "GitHub",
+      "author": "WyrmClimberManacle",
+      "tags": [
+        "⭐ 451",
+        "Makefile"
       ],
       "min": null,
       "stars": 451
