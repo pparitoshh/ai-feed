@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T16:03:35.137Z",
+  "generatedAt": "2026-11-28T14:59:39.161Z",
   "count": 24,
   "cards": [
     {
@@ -119,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "1jg3pn8",
+      "type": "news",
+      "title": "Holiday Scams 2026: 9 Shocking Traps to Avoid Right Now",
+      "desc": "Holiday scams are surging at the exact moment you are most distracted. Black Friday is behind us, Cyber Monday is two days away, and millions of people are juggling gift lists, shipping updates and limited-time deals. Scammers know that hurried shoppers make mistakes. In 2026 they also have better t",
+      "link": "https://imfounder.com/science-tech/holiday-scams-2026-how-to-avoid/",
+      "date": "Sat, 28 Nov 2026 06:42:56 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [],
+      "min": 9
+    },
+    {
       "id": "1ez8399",
       "type": "news",
       "title": "Black Friday 2026: 100 Incredible Deals, Massive Savings and the Ultimate Global Shopping Guide",
@@ -129,18 +141,6 @@
       "author": "Editor",
       "tags": [],
       "min": 18
-    },
-    {
-      "id": "l14wf5",
-      "type": "news",
-      "title": "The AI Gold Rush Faces a Reality Check: 7 Brutal Truths Behind the Billion-Dollar Boom",
-      "desc": "The&#160;AI gold rush&#160;is entering its most consequential phase. After years of extraordinary investment, record-breaking valuations, technological breakthroughs and promises of unprecedented productivity, the artificial intelligence industry is confronting a fundamental question: Can AI generat",
-      "link": "https://imfounder.com/science-tech/ai/ai-gold-rush-reality-check/",
-      "date": "Thu, 26 Nov 2026 10:00:00 +0000",
-      "source": "IM Founder",
-      "author": "Editor",
-      "tags": [],
-      "min": 15
     },
     {
       "id": "c9376m",
@@ -157,6 +157,18 @@
       ],
       "min": null,
       "stars": 453
+    },
+    {
+      "id": "l14wf5",
+      "type": "news",
+      "title": "The AI Gold Rush Faces a Reality Check: 7 Brutal Truths Behind the Billion-Dollar Boom",
+      "desc": "The&#160;AI gold rush&#160;is entering its most consequential phase. After years of extraordinary investment, record-breaking valuations, technological breakthroughs and promises of unprecedented productivity, the artificial intelligence industry is confronting a fundamental question: Can AI generat",
+      "link": "https://imfounder.com/science-tech/ai/ai-gold-rush-reality-check/",
+      "date": "Thu, 26 Nov 2026 10:00:00 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [],
+      "min": 15
     },
     {
       "id": "e1844y",
@@ -211,18 +223,6 @@
       "min": 13
     },
     {
-      "id": "1ad0px9",
-      "type": "news",
-      "title": "Thanksgiving 2026: 7 Shocking Ways to Beat Rising Costs on the Busiest Travel Week of the Year",
-      "desc": "Thanksgiving 2026 arrives on Thursday, November 26, and with only five days left, the pressure is building in kitchens, airports and border lanes at once. The numbers explain why. The American Farm Bureau Federation (AFBF) priced a classic feast for ten at $58.63, the first yearly increase since the",
-      "link": "https://imfounder.com/lifestyle/thanksgiving-2026-budget-hosting-travel-tips/",
-      "date": "Sat, 21 Nov 2026 13:17:04 +0000",
-      "source": "IM Founder",
-      "author": "Oliver Timbrell",
-      "tags": [],
-      "min": 11
-    },
-    {
       "id": "1s103qp",
       "type": "github",
       "title": "WingDataVacuum/Gemini-Config-Checker-",
@@ -239,14 +239,14 @@
       "stars": 451
     },
     {
-      "id": "12rsk9t",
+      "id": "1ad0px9",
       "type": "news",
-      "title": "Tech and Entertainment News This Week: 15 Shocking, Record-Breaking Stories You Can&#8217;t Miss",
-      "desc": "Tech and entertainment news this week delivered a rare mix of record-setting finance, courtroom drama and pop-culture spectacle. Between November 13 and November 20, 2026, Anthropic completed the largest IPO on record, GTA 6 launched to near-perfect reviews, Nvidia reported earnings under an interim",
-      "link": "https://imfounder.com/science-tech/tech-and-entertainment-news-this-week/",
-      "date": "Fri, 20 Nov 2026 10:20:00 +0000",
+      "title": "Thanksgiving 2026: 7 Shocking Ways to Beat Rising Costs on the Busiest Travel Week of the Year",
+      "desc": "Thanksgiving 2026 arrives on Thursday, November 26, and with only five days left, the pressure is building in kitchens, airports and border lanes at once. The numbers explain why. The American Farm Bureau Federation (AFBF) priced a classic feast for ten at $58.63, the first yearly increase since the",
+      "link": "https://imfounder.com/lifestyle/thanksgiving-2026-budget-hosting-travel-tips/",
+      "date": "Sat, 21 Nov 2026 13:17:04 +0000",
       "source": "IM Founder",
-      "author": "Neha Slatch",
+      "author": "Oliver Timbrell",
       "tags": [],
       "min": 11
     },
@@ -299,30 +299,30 @@
       "stars": 451
     },
     {
-      "id": "18ss48h",
+      "id": "k9yz1",
       "type": "github",
-      "title": "TurtleReside/Gemini-Config-Checker-",
+      "title": "WyrmClimberManacle/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/TurtleReside/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
+      "link": "https://github.com/WyrmClimberManacle/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:48:18Z",
       "source": "GitHub",
-      "author": "TurtleReside",
+      "author": "WyrmClimberManacle",
       "tags": [
         "⭐ 451",
-        "Go"
+        "Makefile"
       ],
       "min": null,
       "stars": 451
     },
     {
-      "id": "13tc3ak",
+      "id": "34vg6r",
       "type": "github",
-      "title": "WharfBoulderColander/Gemini-Config-Checker-",
+      "title": "WinnerSpecialist/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:12Z",
+      "link": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:17Z",
       "source": "GitHub",
-      "author": "WharfBoulderColander",
+      "author": "WinnerSpecialist",
       "tags": [
         "⭐ 451",
         "Makefile"
