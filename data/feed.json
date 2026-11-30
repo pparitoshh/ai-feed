@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-11-29T14:59:13.938Z",
-  "count": 35,
+  "generatedAt": "2026-11-30T18:15:15.125Z",
+  "count": 44,
   "cards": [
+    {
+      "id": "1mwgnxq",
+      "type": "substack",
+      "title": "🚨 24 hours left: Black Week discount ends tomorrow",
+      "desc": "Hi everyone,",
+      "link": "https://todatabeyond.substack.com/p/24-hours-left-black-week-discount",
+      "date": "Mon, 30 Nov 2026 11:21:30 GMT",
+      "source": "To Data & Beyond",
+      "author": "Youssef Hosni",
+      "tags": [],
+      "min": 1
+    },
     {
       "id": "1t8uoku",
       "type": "substack",
@@ -55,20 +67,6 @@
       "min": 19
     },
     {
-      "id": "16k7vve",
-      "type": "substack",
-      "title": "Building a Deep-Search Agent with the Claude Agent SDK — Part 2",
-      "desc": "Add planning, evidence validation, conflict handling, and bounded research iteration to the Python collector.",
-      "link": "https://todatabeyond.substack.com/p/building-a-deep-search-agent-with",
-      "date": "Mon, 09 Nov 2026 23:25:42 GMT",
-      "source": "To Data & Beyond",
-      "author": "Youssef Hosni",
-      "tags": [
-        "agents"
-      ],
-      "min": 37
-    },
-    {
       "id": "16u7q0k",
       "type": "github",
       "title": "YellowLaborerMarket/Gemini-Config-Checker-",
@@ -83,6 +81,20 @@
       ],
       "min": null,
       "stars": 256
+    },
+    {
+      "id": "16k7vve",
+      "type": "substack",
+      "title": "Building a Deep-Search Agent with the Claude Agent SDK — Part 2",
+      "desc": "Add planning, evidence validation, conflict handling, and bounded research iteration to the Python collector.",
+      "link": "https://todatabeyond.substack.com/p/building-a-deep-search-agent-with",
+      "date": "Mon, 09 Nov 2026 23:25:42 GMT",
+      "source": "To Data & Beyond",
+      "author": "Youssef Hosni",
+      "tags": [
+        "agents"
+      ],
+      "min": 37
     },
     {
       "id": "1w7vvmc",
@@ -114,18 +126,16 @@
       "min": 2
     },
     {
-      "id": "p49p28",
+      "id": "1k9ove3",
       "type": "substack",
-      "title": "A Practical Roadmap to Forward Deployed Engineering in AI",
-      "desc": "Twelve skills, one enterprise workflow, and the evidence to show you can deploy it responsibly.",
-      "link": "https://todatabeyond.substack.com/p/a-practical-roadmap-to-forward-deployed",
-      "date": "Sat, 24 Oct 2026 03:49:39 GMT",
-      "source": "To Data & Beyond",
-      "author": "Youssef Hosni",
-      "tags": [
-        "mlops"
-      ],
-      "min": 20
+      "title": "The Week in AI: Repos & Research",
+      "desc": "Get ahead of the curve with LLM Watch",
+      "link": "https://www.llmwatch.com/p/the-week-in-ai-repos-and-research",
+      "date": "Sun, 29 Nov 2026 19:50:54 GMT",
+      "source": "LLM Watch",
+      "author": "Pascal Biese",
+      "tags": [],
+      "min": 3
     },
     {
       "id": "n4i63z",
@@ -138,20 +148,6 @@
       "author": "Pascal Biese",
       "tags": [
         "agents"
-      ],
-      "min": 1
-    },
-    {
-      "id": "19mzpnj",
-      "type": "substack",
-      "title": "LLM Watch Weekly: Research, Repos & Releases",
-      "desc": "Get ahead of the curve with LLM Watch",
-      "link": "https://www.llmwatch.com/p/llm-watch-weekly-research-repos-and",
-      "date": "Sun, 22 Nov 2026 15:16:53 GMT",
-      "source": "LLM Watch",
-      "author": "Pascal Biese",
-      "tags": [
-        "LLM"
       ],
       "min": 1
     },
@@ -170,6 +166,20 @@
       ],
       "min": null,
       "stars": 255
+    },
+    {
+      "id": "19mzpnj",
+      "type": "substack",
+      "title": "LLM Watch Weekly: Research, Repos & Releases",
+      "desc": "Get ahead of the curve with LLM Watch",
+      "link": "https://www.llmwatch.com/p/llm-watch-weekly-research-repos-and",
+      "date": "Sun, 22 Nov 2026 15:16:53 GMT",
+      "source": "LLM Watch",
+      "author": "Pascal Biese",
+      "tags": [
+        "LLM"
+      ],
+      "min": 1
     },
     {
       "id": "9zua9v",
@@ -224,20 +234,6 @@
       "min": 1
     },
     {
-      "id": "165k7iv",
-      "type": "substack",
-      "title": "Build Durable, Secure Long-Running Agents",
-      "desc": "From crashes, throwaway code and surprise bills to a $74.63 run you are proud of",
-      "link": "https://www.decodingai.com/p/build-durable-secure-long-running-agents",
-      "date": "Tue, 17 Nov 2026 07:02:53 GMT",
-      "source": "Decoding AI Mag",
-      "author": "Paul Iusztin",
-      "tags": [
-        "agents"
-      ],
-      "min": 22
-    },
-    {
       "id": "1s103qp",
       "type": "github",
       "title": "WingDataVacuum/Gemini-Config-Checker-",
@@ -252,6 +248,20 @@
       ],
       "min": null,
       "stars": 253
+    },
+    {
+      "id": "165k7iv",
+      "type": "substack",
+      "title": "Build Durable, Secure Long-Running Agents",
+      "desc": "From crashes, throwaway code and surprise bills to a $74.63 run you are proud of",
+      "link": "https://www.decodingai.com/p/build-durable-secure-long-running-agents",
+      "date": "Tue, 17 Nov 2026 07:02:53 GMT",
+      "source": "Decoding AI Mag",
+      "author": "Paul Iusztin",
+      "tags": [
+        "agents"
+      ],
+      "min": 22
     },
     {
       "id": "4z2uiw",
@@ -304,18 +314,6 @@
       "min": 17
     },
     {
-      "id": "rm4aw5",
-      "type": "chip",
-      "title": "Common pitfalls when building generative AI applications",
-      "desc": "&lt;p&gt;As we’re still in the early days of building applications with foundation models, it’s normal to make mistakes. This is a quick note with examples of some of the most common pitfalls that I’ve seen, both from public case studies and from my personal experience.&lt;/p&gt; &lt;p&gt;Because th",
-      "link": "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
-      "date": "Thu, 16 Jan 2025 00:00:00 +0000",
-      "source": "Chip Huyen",
-      "author": "Chip Huyen",
-      "tags": [],
-      "min": 10
-    },
-    {
       "id": "15zvp90",
       "type": "github",
       "title": "TypeTyrantScheme/Gemini-Config-Checker-",
@@ -330,6 +328,18 @@
       ],
       "min": null,
       "stars": 253
+    },
+    {
+      "id": "rm4aw5",
+      "type": "chip",
+      "title": "Common pitfalls when building generative AI applications",
+      "desc": "&lt;p&gt;As we’re still in the early days of building applications with foundation models, it’s normal to make mistakes. This is a quick note with examples of some of the most common pitfalls that I’ve seen, both from public case studies and from my personal experience.&lt;/p&gt; &lt;p&gt;Because th",
+      "link": "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
+      "date": "Thu, 16 Jan 2025 00:00:00 +0000",
+      "source": "Chip Huyen",
+      "author": "Chip Huyen",
+      "tags": [],
+      "min": 10
     },
     {
       "id": "ddpysz",
@@ -384,6 +394,22 @@
       "min": 12
     },
     {
+      "id": "1q6xb1z",
+      "type": "github",
+      "title": "WindGatorRise37/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:17Z",
+      "source": "GitHub",
+      "author": "WindGatorRise37",
+      "tags": [
+        "⭐ 253",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 253
+    },
+    {
       "id": "oesf1f",
       "type": "chip",
       "title": "Predictive Human Preference: From Model Ranking to Model Routing",
@@ -394,22 +420,6 @@
       "author": "Chip Huyen",
       "tags": [],
       "min": 15
-    },
-    {
-      "id": "csmh99",
-      "type": "github",
-      "title": "WireProvostPucker/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:48:15Z",
-      "source": "GitHub",
-      "author": "WireProvostPucker",
-      "tags": [
-        "⭐ 253",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 253
     },
     {
       "id": "1v2xfi7",
@@ -436,20 +446,111 @@
       "min": 30
     },
     {
-      "id": "1q6xb1z",
+      "id": "1094ycu",
+      "type": "news",
+      "title": "The Trillion-Dollar Food Pipeline, Part IV: Follow the Money From Farm to Fortune",
+      "desc": "The final installment of IMFounder&#8217;s investigation follows the food dollar beyond farms, ports and shipping lanes—and into the financial statements of the corporations that process, distribute, manufacture and sell what the world eats. A farmer grows the crop. A merchant buys it. A terminal lo",
+      "link": "https://imfounder.com/entrepreneurship/business/food-supply-chain-profits-part-4/",
+      "date": "Mon, 30 Nov 2026 09:17:00 +0000",
+      "source": "IM Founder",
+      "author": "Renée Tomato",
+      "tags": [
+        "distributed"
+      ],
+      "min": 13
+    },
+    {
+      "id": "1y4i7um",
+      "type": "news",
+      "title": "Cyber Monday 2026: 7 Powerful Trends That Will Transform the Future of E-Commerce",
+      "desc": "Cyber Monday 2026 is about much more than discounted smartphones, laptops, fashion and household products. It represents a fundamental transformation in how consumers discover, evaluate and purchase products, how businesses compete for customer attention, and how artificial intelligence is redefinin",
+      "link": "https://imfounder.com/lifestyle/cyber-monday-2026-future-of-ecommerce/",
+      "date": "Sun, 29 Nov 2026 14:34:53 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [
+        "agents",
+        "transformers"
+      ],
+      "min": 16
+    },
+    {
+      "id": "k9yz1",
       "type": "github",
-      "title": "WindGatorRise37/Gemini-Config-Checker-",
+      "title": "WyrmClimberManacle/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:17Z",
+      "link": "https://github.com/WyrmClimberManacle/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:48:18Z",
       "source": "GitHub",
-      "author": "WindGatorRise37",
+      "author": "WyrmClimberManacle",
       "tags": [
         "⭐ 253",
         "Makefile"
       ],
       "min": null,
       "stars": 253
+    },
+    {
+      "id": "1jg3pn8",
+      "type": "news",
+      "title": "Holiday Scams 2026: 9 Shocking Traps to Avoid Right Now",
+      "desc": "Holiday scams are surging at the exact moment you are most distracted. Black Friday is behind us, Cyber Monday is two days away, and millions of people are juggling gift lists, shipping updates and limited-time deals. Scammers know that hurried shoppers make mistakes. In 2026 they also have better t",
+      "link": "https://imfounder.com/science-tech/holiday-scams-2026-how-to-avoid/",
+      "date": "Sat, 28 Nov 2026 06:42:56 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [],
+      "min": 9
+    },
+    {
+      "id": "1ez8399",
+      "type": "news",
+      "title": "Black Friday 2026: 100 Incredible Deals, Massive Savings and the Ultimate Global Shopping Guide",
+      "desc": "Black Friday 2026 is officially here, bringing millions of deals, competitive price cuts, exclusive product bundles and limited-time offers across the world. From Apple MacBooks and gaming consoles to home appliances, designer clothing, smart televisions, travel packages and artificial intelligence ",
+      "link": "https://imfounder.com/lifestyle/black-friday-2026-best-deals/",
+      "date": "Fri, 27 Nov 2026 12:08:43 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [],
+      "min": 18
+    },
+    {
+      "id": "l14wf5",
+      "type": "news",
+      "title": "The AI Gold Rush Faces a Reality Check: 7 Brutal Truths Behind the Billion-Dollar Boom",
+      "desc": "The&#160;AI gold rush&#160;is entering its most consequential phase. After years of extraordinary investment, record-breaking valuations, technological breakthroughs and promises of unprecedented productivity, the artificial intelligence industry is confronting a fundamental question: Can AI generat",
+      "link": "https://imfounder.com/science-tech/ai/ai-gold-rush-reality-check/",
+      "date": "Thu, 26 Nov 2026 10:00:00 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [],
+      "min": 15
+    },
+    {
+      "id": "e1844y",
+      "type": "news",
+      "title": "AI-Powered Finance: 7 Powerful Startup Ideas That Could Unlock the Next Billion-Dollar Opportunity",
+      "desc": "AI-powered finance could represent one of the most commercially significant startup opportunities of the next decade. While much of the technology industry remains focused on conversational chatbots, AI-generated content and digital assistants, a deeper transformation is taking place in how individu",
+      "link": "https://imfounder.com/entrepreneurship/ai-powered-finance/",
+      "date": "Wed, 25 Nov 2026 13:39:45 +0000",
+      "source": "IM Founder",
+      "author": "Kirat Singh",
+      "tags": [
+        "agents"
+      ],
+      "min": 16
+    },
+    {
+      "id": "j955pc",
+      "type": "news",
+      "title": "Jensen Huang Shock: 7 Explosive Reactions From Musk and Big Tech",
+      "desc": "Jensen Huang&#160;is once again the CEO of Nvidia, and the way it happened has stunned Silicon Valley. Nvidia&#8217;s board voted unanimously on November 23, 2026 to reinstate Jensen Huang as President, CEO and board director, effective immediately. Just eleven days earlier, on November 12, the comp",
+      "link": "https://imfounder.com/science-tech/jensen-huang-nvidia-elon-musk-tech-giants-reactions/",
+      "date": "Tue, 24 Nov 2026 10:00:00 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [],
+      "min": 9
     },
     {
       "id": "18ss48h",
@@ -468,14 +569,28 @@
       "stars": 253
     },
     {
-      "id": "34vg6r",
+      "id": "1rqbq2r",
+      "type": "news",
+      "title": "Waabi and Wellness Monster: 2 Remarkable Canadian Startups Transforming AI and Healthy Food",
+      "desc": "Waabi and Wellness Monster operate in industries that could hardly be more different. One is developing artificial intelligence capable of driving massive commercial trucks without human intervention. The other is trying to change what children eat by challenging the conventional snack aisle. Yet bo",
+      "link": "https://imfounder.com/science-tech/ai/waabi-and-wellness-monster-canadian-startups/",
+      "date": "Mon, 23 Nov 2026 12:49:31 +0000",
+      "source": "IM Founder",
+      "author": "Neha Slatch",
+      "tags": [
+        "transformers"
+      ],
+      "min": 18
+    },
+    {
+      "id": "13tc3ak",
       "type": "github",
-      "title": "WinnerSpecialist/Gemini-Config-Checker-",
+      "title": "WharfBoulderColander/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:17Z",
+      "link": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:12Z",
       "source": "GitHub",
-      "author": "WinnerSpecialist",
+      "author": "WharfBoulderColander",
       "tags": [
         "⭐ 253",
         "Makefile"
