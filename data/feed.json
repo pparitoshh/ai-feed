@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:04:54.343Z",
+  "generatedAt": "2026-12-03T06:08:05.772Z",
   "count": 24,
   "cards": [
     {
@@ -119,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "zq0igs",
+      "type": "news",
+      "title": "Government Startup Grants: 63 Powerful Ways to Win Free Funding in the US and Canada",
+      "desc": "Government startup grants are among the few funding sources that ask for no equity, no repayment and no board seat. They are also among the least understood. Founders in the United States and Canada leave real money on the table because they assume grants are only for nonprofits, or because they can",
+      "link": "https://imfounder.com/entrepreneurship/funding-finance/government-startup-grants-us-canada/",
+      "date": "Wed, 02 Dec 2026 10:00:00 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [],
+      "min": 11
+    },
+    {
       "id": "1qf0j3l",
       "type": "news",
       "title": "Lucid Motors Collapse: 5 Brutal Lessons From a $90B Crash",
@@ -129,20 +141,6 @@
       "author": "Neha Slatch",
       "tags": [],
       "min": 8
-    },
-    {
-      "id": "1094ycu",
-      "type": "news",
-      "title": "The Trillion-Dollar Food Pipeline, Part IV: Follow the Money From Farm to Fortune",
-      "desc": "The final installment of IMFounder&#8217;s investigation follows the food dollar beyond farms, ports and shipping lanes—and into the financial statements of the corporations that process, distribute, manufacture and sell what the world eats. A farmer grows the crop. A merchant buys it. A terminal lo",
-      "link": "https://imfounder.com/entrepreneurship/business/food-supply-chain-profits-part-4/",
-      "date": "Mon, 30 Nov 2026 09:17:00 +0000",
-      "source": "IM Founder",
-      "author": "Renée Tomato",
-      "tags": [
-        "distributed"
-      ],
-      "min": 13
     },
     {
       "id": "c9376m",
@@ -159,6 +157,20 @@
       ],
       "min": null,
       "stars": 255
+    },
+    {
+      "id": "1094ycu",
+      "type": "news",
+      "title": "The Trillion-Dollar Food Pipeline, Part IV: Follow the Money From Farm to Fortune",
+      "desc": "The final installment of IMFounder&#8217;s investigation follows the food dollar beyond farms, ports and shipping lanes—and into the financial statements of the corporations that process, distribute, manufacture and sell what the world eats. A farmer grows the crop. A merchant buys it. A terminal lo",
+      "link": "https://imfounder.com/entrepreneurship/business/food-supply-chain-profits-part-4/",
+      "date": "Mon, 30 Nov 2026 09:17:00 +0000",
+      "source": "IM Founder",
+      "author": "Renée Tomato",
+      "tags": [
+        "distributed"
+      ],
+      "min": 13
     },
     {
       "id": "1y4i7um",
@@ -212,20 +224,6 @@
       "min": 15
     },
     {
-      "id": "e1844y",
-      "type": "news",
-      "title": "AI-Powered Finance: 7 Powerful Startup Ideas That Could Unlock the Next Billion-Dollar Opportunity",
-      "desc": "AI-powered finance could represent one of the most commercially significant startup opportunities of the next decade. While much of the technology industry remains focused on conversational chatbots, AI-generated content and digital assistants, a deeper transformation is taking place in how individu",
-      "link": "https://imfounder.com/entrepreneurship/ai-powered-finance/",
-      "date": "Wed, 25 Nov 2026 13:39:45 +0000",
-      "source": "IM Founder",
-      "author": "Kirat Singh",
-      "tags": [
-        "agents"
-      ],
-      "min": 16
-    },
-    {
       "id": "1s103qp",
       "type": "github",
       "title": "WingDataVacuum/Gemini-Config-Checker-",
@@ -242,16 +240,18 @@
       "stars": 253
     },
     {
-      "id": "j955pc",
+      "id": "e1844y",
       "type": "news",
-      "title": "Jensen Huang Shock: 7 Explosive Reactions From Musk and Big Tech",
-      "desc": "Jensen Huang&#160;is once again the CEO of Nvidia, and the way it happened has stunned Silicon Valley. Nvidia&#8217;s board voted unanimously on November 23, 2026 to reinstate Jensen Huang as President, CEO and board director, effective immediately. Just eleven days earlier, on November 12, the comp",
-      "link": "https://imfounder.com/science-tech/jensen-huang-nvidia-elon-musk-tech-giants-reactions/",
-      "date": "Tue, 24 Nov 2026 10:00:00 +0000",
+      "title": "AI-Powered Finance: 7 Powerful Startup Ideas That Could Unlock the Next Billion-Dollar Opportunity",
+      "desc": "AI-powered finance could represent one of the most commercially significant startup opportunities of the next decade. While much of the technology industry remains focused on conversational chatbots, AI-generated content and digital assistants, a deeper transformation is taking place in how individu",
+      "link": "https://imfounder.com/entrepreneurship/ai-powered-finance/",
+      "date": "Wed, 25 Nov 2026 13:39:45 +0000",
       "source": "IM Founder",
-      "author": "Taranjeet Slatch",
-      "tags": [],
-      "min": 9
+      "author": "Kirat Singh",
+      "tags": [
+        "agents"
+      ],
+      "min": 16
     },
     {
       "id": "15zvp90",
@@ -302,22 +302,6 @@
       "stars": 253
     },
     {
-      "id": "13tc3ak",
-      "type": "github",
-      "title": "WharfBoulderColander/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:12Z",
-      "source": "GitHub",
-      "author": "WharfBoulderColander",
-      "tags": [
-        "⭐ 253",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 253
-    },
-    {
       "id": "csmh99",
       "type": "github",
       "title": "WireProvostPucker/Gemini-Config-Checker-",
@@ -326,6 +310,22 @@
       "date": "2026-11-15T16:48:15Z",
       "source": "GitHub",
       "author": "WireProvostPucker",
+      "tags": [
+        "⭐ 253",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 253
+    },
+    {
+      "id": "k9yz1",
+      "type": "github",
+      "title": "WyrmClimberManacle/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/WyrmClimberManacle/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:48:18Z",
+      "source": "GitHub",
+      "author": "WyrmClimberManacle",
       "tags": [
         "⭐ 253",
         "Makefile"
