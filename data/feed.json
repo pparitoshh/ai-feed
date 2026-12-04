@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:08:05.772Z",
+  "generatedAt": "2026-12-04T14:16:05.294Z",
   "count": 24,
   "cards": [
     {
@@ -67,20 +67,20 @@
       "min": 12
     },
     {
-      "id": "16u7q0k",
+      "id": "39yu5s",
       "type": "github",
-      "title": "YellowLaborerMarket/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:48:18Z",
+      "title": "wzc520pyfm/open-intelligent-ui",
+      "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+      "link": "https://github.com/wzc520pyfm/open-intelligent-ui",
+      "date": "2026-11-22T06:22:10Z",
       "source": "GitHub",
-      "author": "YellowLaborerMarket",
+      "author": "wzc520pyfm",
       "tags": [
-        "⭐ 256",
-        "Makefile"
+        "⭐ 289",
+        "TypeScript"
       ],
       "min": null,
-      "stars": 256
+      "stars": 289
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,46 @@
       "min": 30
     },
     {
+      "id": "1l3v3hj",
+      "type": "news",
+      "title": "Biggest Startup Funding Rounds 2026: 12 Shocking Deals and Exits That Rewrote Venture Capital",
+      "desc": "The biggest startup funding rounds 2026 has produced are not just larger than anything before them. They have changed what a &#8220;startup&#8221; is. Crunchbase counted a record $510 billion in global venture funding in the first half of the year, already more than the roughly $440 billion invested",
+      "link": "https://imfounder.com/science-tech/ai/biggest-startup-funding-rounds-2026/",
+      "date": "Fri, 04 Dec 2026 13:37:29 +0000",
+      "source": "IM Founder",
+      "author": "Kirat Singh",
+      "tags": [],
+      "min": 9
+    },
+    {
+      "id": "pimh89",
+      "type": "news",
+      "title": "Disney Almost Let Fans Make AI Star Wars Edits. Who Was Getting Paid?",
+      "desc": "Disney&#8217;s $1 billion Sora deal never closed. Now a TikTok creator program is bringing fan videos to Disney+, and the public terms still don&#8217;t say whether the fans get paid. $1 billion proposed equity investment &#124; 200+ characters in the proposed license &#124; $0 exchanged, according ",
+      "link": "https://imfounder.com/entrepreneurship/business/disney-tiktok-deal-creator-compensation/",
+      "date": "Thu, 03 Dec 2026 10:00:00 +0000",
+      "source": "IM Founder",
+      "author": "Renée Tomato",
+      "tags": [],
+      "min": 11
+    },
+    {
+      "id": "16u7q0k",
+      "type": "github",
+      "title": "YellowLaborerMarket/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:48:18Z",
+      "source": "GitHub",
+      "author": "YellowLaborerMarket",
+      "tags": [
+        "⭐ 255",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 255
+    },
+    {
       "id": "zq0igs",
       "type": "news",
       "title": "Government Startup Grants: 63 Powerful Ways to Win Free Funding in the US and Canada",
@@ -141,22 +181,6 @@
       "author": "Neha Slatch",
       "tags": [],
       "min": 8
-    },
-    {
-      "id": "c9376m",
-      "type": "github",
-      "title": "weightcashiercupola/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:11Z",
-      "source": "GitHub",
-      "author": "weightcashiercupola",
-      "tags": [
-        "⭐ 255",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 255
     },
     {
       "id": "1094ycu",
@@ -200,6 +224,22 @@
       "min": 9
     },
     {
+      "id": "c9376m",
+      "type": "github",
+      "title": "weightcashiercupola/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:11Z",
+      "source": "GitHub",
+      "author": "weightcashiercupola",
+      "tags": [
+        "⭐ 254",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 254
+    },
+    {
       "id": "1ez8399",
       "type": "news",
       "title": "Black Friday 2026: 100 Incredible Deals, Massive Savings and the Ultimate Global Shopping Guide",
@@ -212,16 +252,20 @@
       "min": 18
     },
     {
-      "id": "l14wf5",
-      "type": "news",
-      "title": "The AI Gold Rush Faces a Reality Check: 7 Brutal Truths Behind the Billion-Dollar Boom",
-      "desc": "The&#160;AI gold rush&#160;is entering its most consequential phase. After years of extraordinary investment, record-breaking valuations, technological breakthroughs and promises of unprecedented productivity, the artificial intelligence industry is confronting a fundamental question: Can AI generat",
-      "link": "https://imfounder.com/science-tech/ai/ai-gold-rush-reality-check/",
-      "date": "Thu, 26 Nov 2026 10:00:00 +0000",
-      "source": "IM Founder",
-      "author": "Editor",
-      "tags": [],
-      "min": 15
+      "id": "15zvp90",
+      "type": "github",
+      "title": "TypeTyrantScheme/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:04Z",
+      "source": "GitHub",
+      "author": "TypeTyrantScheme",
+      "tags": [
+        "⭐ 252",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 252
     },
     {
       "id": "1s103qp",
@@ -233,73 +277,11 @@
       "source": "GitHub",
       "author": "WingDataVacuum",
       "tags": [
-        "⭐ 253",
+        "⭐ 252",
         "Makefile"
       ],
       "min": null,
-      "stars": 253
-    },
-    {
-      "id": "e1844y",
-      "type": "news",
-      "title": "AI-Powered Finance: 7 Powerful Startup Ideas That Could Unlock the Next Billion-Dollar Opportunity",
-      "desc": "AI-powered finance could represent one of the most commercially significant startup opportunities of the next decade. While much of the technology industry remains focused on conversational chatbots, AI-generated content and digital assistants, a deeper transformation is taking place in how individu",
-      "link": "https://imfounder.com/entrepreneurship/ai-powered-finance/",
-      "date": "Wed, 25 Nov 2026 13:39:45 +0000",
-      "source": "IM Founder",
-      "author": "Kirat Singh",
-      "tags": [
-        "agents"
-      ],
-      "min": 16
-    },
-    {
-      "id": "15zvp90",
-      "type": "github",
-      "title": "TypeTyrantScheme/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
-      "source": "GitHub",
-      "author": "TypeTyrantScheme",
-      "tags": [
-        "⭐ 253",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 253
-    },
-    {
-      "id": "1q6xb1z",
-      "type": "github",
-      "title": "WindGatorRise37/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:17Z",
-      "source": "GitHub",
-      "author": "WindGatorRise37",
-      "tags": [
-        "⭐ 253",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 253
-    },
-    {
-      "id": "18ss48h",
-      "type": "github",
-      "title": "TurtleReside/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/TurtleReside/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
-      "source": "GitHub",
-      "author": "TurtleReside",
-      "tags": [
-        "⭐ 253",
-        "Go"
-      ],
-      "min": null,
-      "stars": 253
+      "stars": 252
     },
     {
       "id": "csmh99",
@@ -311,27 +293,43 @@
       "source": "GitHub",
       "author": "WireProvostPucker",
       "tags": [
-        "⭐ 253",
+        "⭐ 252",
         "Makefile"
       ],
       "min": null,
-      "stars": 253
+      "stars": 252
     },
     {
-      "id": "k9yz1",
+      "id": "34vg6r",
       "type": "github",
-      "title": "WyrmClimberManacle/Gemini-Config-Checker-",
+      "title": "WinnerSpecialist/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WyrmClimberManacle/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:48:18Z",
+      "link": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:17Z",
       "source": "GitHub",
-      "author": "WyrmClimberManacle",
+      "author": "WinnerSpecialist",
       "tags": [
-        "⭐ 253",
+        "⭐ 252",
         "Makefile"
       ],
       "min": null,
-      "stars": 253
+      "stars": 252
+    },
+    {
+      "id": "18ss48h",
+      "type": "github",
+      "title": "TurtleReside/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/TurtleReside/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:04Z",
+      "source": "GitHub",
+      "author": "TurtleReside",
+      "tags": [
+        "⭐ 252",
+        "Go"
+      ],
+      "min": null,
+      "stars": 252
     }
   ]
 }
