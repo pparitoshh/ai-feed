@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:16:05.294Z",
+  "generatedAt": "2026-12-05T15:09:32.542Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 289",
+        "⭐ 336",
         "TypeScript"
       ],
       "min": null,
-      "stars": 289
+      "stars": 336
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,20 @@
       "min": 30
     },
     {
+      "id": "rsrmpy",
+      "type": "news",
+      "title": "Cozy Home Office Upgrades: 11 Powerful Winter Wins",
+      "desc": "Cozy home office upgrades are the cheapest productivity investment most remote workers and founders never make. Every December the pattern repeats. Days shrink, the room gets colder, the chair feels worse, and the laptop you crushed deadlines on in July suddenly feels like a punishment. I treat a wo",
+      "link": "https://imfounder.com/lifestyle/cozy-home-office-upgrades-winter/",
+      "date": "Sat, 05 Dec 2026 10:09:00 +0000",
+      "source": "IM Founder",
+      "author": "Oliver Timbrell",
+      "tags": [
+        "mlops"
+      ],
+      "min": 11
+    },
+    {
       "id": "1l3v3hj",
       "type": "news",
       "title": "Biggest Startup Funding Rounds 2026: 12 Shocking Deals and Exits That Rewrote Venture Capital",
@@ -129,18 +143,6 @@
       "author": "Kirat Singh",
       "tags": [],
       "min": 9
-    },
-    {
-      "id": "pimh89",
-      "type": "news",
-      "title": "Disney Almost Let Fans Make AI Star Wars Edits. Who Was Getting Paid?",
-      "desc": "Disney&#8217;s $1 billion Sora deal never closed. Now a TikTok creator program is bringing fan videos to Disney+, and the public terms still don&#8217;t say whether the fans get paid. $1 billion proposed equity investment &#124; 200+ characters in the proposed license &#124; $0 exchanged, according ",
-      "link": "https://imfounder.com/entrepreneurship/business/disney-tiktok-deal-creator-compensation/",
-      "date": "Thu, 03 Dec 2026 10:00:00 +0000",
-      "source": "IM Founder",
-      "author": "Renée Tomato",
-      "tags": [],
-      "min": 11
     },
     {
       "id": "16u7q0k",
@@ -157,6 +159,18 @@
       ],
       "min": null,
       "stars": 255
+    },
+    {
+      "id": "pimh89",
+      "type": "news",
+      "title": "Disney Almost Let Fans Make AI Star Wars Edits. Who Was Getting Paid?",
+      "desc": "Disney&#8217;s $1 billion Sora deal never closed. Now a TikTok creator program is bringing fan videos to Disney+, and the public terms still don&#8217;t say whether the fans get paid. $1 billion proposed equity investment &#124; 200+ characters in the proposed license &#124; $0 exchanged, according ",
+      "link": "https://imfounder.com/entrepreneurship/business/disney-tiktok-deal-creator-compensation/",
+      "date": "Thu, 03 Dec 2026 10:00:00 +0000",
+      "source": "IM Founder",
+      "author": "Renée Tomato",
+      "tags": [],
+      "min": 11
     },
     {
       "id": "zq0igs",
@@ -212,18 +226,6 @@
       "min": 16
     },
     {
-      "id": "1jg3pn8",
-      "type": "news",
-      "title": "Holiday Scams 2026: 9 Shocking Traps to Avoid Right Now",
-      "desc": "Holiday scams are surging at the exact moment you are most distracted. Black Friday is behind us, Cyber Monday is two days away, and millions of people are juggling gift lists, shipping updates and limited-time deals. Scammers know that hurried shoppers make mistakes. In 2026 they also have better t",
-      "link": "https://imfounder.com/science-tech/holiday-scams-2026-how-to-avoid/",
-      "date": "Sat, 28 Nov 2026 06:42:56 +0000",
-      "source": "IM Founder",
-      "author": "Taranjeet Slatch",
-      "tags": [],
-      "min": 9
-    },
-    {
       "id": "c9376m",
       "type": "github",
       "title": "weightcashiercupola/Gemini-Config-Checker-",
@@ -240,32 +242,16 @@
       "stars": 254
     },
     {
-      "id": "1ez8399",
+      "id": "1jg3pn8",
       "type": "news",
-      "title": "Black Friday 2026: 100 Incredible Deals, Massive Savings and the Ultimate Global Shopping Guide",
-      "desc": "Black Friday 2026 is officially here, bringing millions of deals, competitive price cuts, exclusive product bundles and limited-time offers across the world. From Apple MacBooks and gaming consoles to home appliances, designer clothing, smart televisions, travel packages and artificial intelligence ",
-      "link": "https://imfounder.com/lifestyle/black-friday-2026-best-deals/",
-      "date": "Fri, 27 Nov 2026 12:08:43 +0000",
+      "title": "Holiday Scams 2026: 9 Shocking Traps to Avoid Right Now",
+      "desc": "Holiday scams are surging at the exact moment you are most distracted. Black Friday is behind us, Cyber Monday is two days away, and millions of people are juggling gift lists, shipping updates and limited-time deals. Scammers know that hurried shoppers make mistakes. In 2026 they also have better t",
+      "link": "https://imfounder.com/science-tech/holiday-scams-2026-how-to-avoid/",
+      "date": "Sat, 28 Nov 2026 06:42:56 +0000",
       "source": "IM Founder",
-      "author": "Editor",
+      "author": "Taranjeet Slatch",
       "tags": [],
-      "min": 18
-    },
-    {
-      "id": "15zvp90",
-      "type": "github",
-      "title": "TypeTyrantScheme/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
-      "source": "GitHub",
-      "author": "TypeTyrantScheme",
-      "tags": [
-        "⭐ 252",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 252
+      "min": 9
     },
     {
       "id": "1s103qp",
@@ -276,6 +262,22 @@
       "date": "2026-11-15T16:47:17Z",
       "source": "GitHub",
       "author": "WingDataVacuum",
+      "tags": [
+        "⭐ 252",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 252
+    },
+    {
+      "id": "15zvp90",
+      "type": "github",
+      "title": "TypeTyrantScheme/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:04Z",
+      "source": "GitHub",
+      "author": "TypeTyrantScheme",
       "tags": [
         "⭐ 252",
         "Makefile"
@@ -300,14 +302,14 @@
       "stars": 252
     },
     {
-      "id": "34vg6r",
+      "id": "k9yz1",
       "type": "github",
-      "title": "WinnerSpecialist/Gemini-Config-Checker-",
+      "title": "WyrmClimberManacle/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:17Z",
+      "link": "https://github.com/WyrmClimberManacle/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:48:18Z",
       "source": "GitHub",
-      "author": "WinnerSpecialist",
+      "author": "WyrmClimberManacle",
       "tags": [
         "⭐ 252",
         "Makefile"
