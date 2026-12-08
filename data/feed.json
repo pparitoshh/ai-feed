@@ -1,352 +1,7 @@
 {
-  "generatedAt": "2026-12-07T18:20:49.738Z",
-  "count": 45,
+  "generatedAt": "2026-12-08T17:36:10.928Z",
+  "count": 24,
   "cards": [
-    {
-      "id": "32xjl",
-      "type": "substack",
-      "title": "Docker for Data Science Projects: A Beginner-Friendly Introduction",
-      "desc": "When shipping your machine learning code to the engineering team, encountering compatibility issues with different operating systems and library versions can be frustrating.",
-      "link": "https://todatabeyond.substack.com/p/docker-for-data-science-projects-d82",
-      "date": "Thu, 03 Dec 2026 07:01:57 GMT",
-      "source": "To Data & Beyond",
-      "author": "Youssef Hosni",
-      "tags": [],
-      "min": 14
-    },
-    {
-      "id": "1skqi7s",
-      "type": "substack",
-      "title": "Canary Trick: Detecting Context Degradation in AI Coding Agents",
-      "desc": "How to detect instruction-following failures, decide when to restart Claude Code or Codex, and preserve important context between sessions.",
-      "link": "https://todatabeyond.substack.com/p/canary-trick-detecting-context-degradation",
-      "date": "Sat, 21 Nov 2026 08:02:16 GMT",
-      "source": "To Data & Beyond",
-      "author": "Youssef Hosni",
-      "tags": [
-        "agents"
-      ],
-      "min": 11
-    },
-    {
-      "id": "11cr51s",
-      "type": "substack",
-      "title": "Building a Deep-Search Agent with the Claude Agent SDK — Part 3",
-      "desc": "Connect the stages in one controller, close timing gaps with dated evidence, enforce run-wide limits, and resume safely after an interruption.",
-      "link": "https://todatabeyond.substack.com/p/building-a-deep-search-agent-with-2dc",
-      "date": "Thu, 12 Nov 2026 12:30:11 GMT",
-      "source": "To Data & Beyond",
-      "author": "Youssef Hosni",
-      "tags": [
-        "agents"
-      ],
-      "min": 19
-    },
-    {
-      "id": "16k7vve",
-      "type": "substack",
-      "title": "Building a Deep-Search Agent with the Claude Agent SDK — Part 2",
-      "desc": "Add planning, evidence validation, conflict handling, and bounded research iteration to the Python collector.",
-      "link": "https://todatabeyond.substack.com/p/building-a-deep-search-agent-with",
-      "date": "Mon, 09 Nov 2026 23:25:42 GMT",
-      "source": "To Data & Beyond",
-      "author": "Youssef Hosni",
-      "tags": [
-        "agents"
-      ],
-      "min": 37
-    },
-    {
-      "id": "1w7vvmc",
-      "type": "substack",
-      "title": "Building a Production Agent with the Claude Agent SDK — Part 1",
-      "desc": "Understand the SDK, compare it with LangChain and LangGraph, and build a Python agent that collects traceable evidence from public sources.",
-      "link": "https://todatabeyond.substack.com/p/building-a-production-agent-with",
-      "date": "Tue, 03 Nov 2026 00:19:20 GMT",
-      "source": "To Data & Beyond",
-      "author": "Youssef Hosni",
-      "tags": [
-        "agents",
-        "mlops"
-      ],
-      "min": 33
-    },
-    {
-      "id": "39yu5s",
-      "type": "github",
-      "title": "wzc520pyfm/open-intelligent-ui",
-      "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
-      "link": "https://github.com/wzc520pyfm/open-intelligent-ui",
-      "date": "2026-11-22T06:22:10Z",
-      "source": "GitHub",
-      "author": "wzc520pyfm",
-      "tags": [
-        "⭐ 461",
-        "TypeScript"
-      ],
-      "min": null,
-      "stars": 461
-    },
-    {
-      "id": "1mcwii0",
-      "type": "substack",
-      "title": "LLM Roadmap 3rd Edition: 31 Chapters, 480 pages & 617 Resources and Projects",
-      "desc": "LLM Roadmap, 3rd edition &#8212; free if you own the 2nd",
-      "link": "https://todatabeyond.substack.com/p/llm-roadmap-3rd-edition-31-chapters",
-      "date": "Tue, 27 Oct 2026 20:31:36 GMT",
-      "source": "To Data & Beyond",
-      "author": "Youssef Hosni",
-      "tags": [
-        "LLM"
-      ],
-      "min": 2
-    },
-    {
-      "id": "p49p28",
-      "type": "substack",
-      "title": "A Practical Roadmap to Forward Deployed Engineering in AI",
-      "desc": "Twelve skills, one enterprise workflow, and the evidence to show you can deploy it responsibly.",
-      "link": "https://todatabeyond.substack.com/p/a-practical-roadmap-to-forward-deployed",
-      "date": "Sat, 24 Oct 2026 03:49:39 GMT",
-      "source": "To Data & Beyond",
-      "author": "Youssef Hosni",
-      "tags": [
-        "mlops"
-      ],
-      "min": 20
-    },
-    {
-      "id": "1w1f80s",
-      "type": "substack",
-      "title": "What your agent actually sees, and how to measure it",
-      "desc": "A course on context architecture, built twice and measured across three runs each",
-      "link": "https://todatabeyond.substack.com/p/what-your-agent-actually-sees-and",
-      "date": "Thu, 22 Oct 2026 06:02:20 GMT",
-      "source": "To Data & Beyond",
-      "author": "Youssef Hosni",
-      "tags": [
-        "agents"
-      ],
-      "min": 2
-    },
-    {
-      "id": "1ktl6t2",
-      "type": "substack",
-      "title": "LLM Watch Weekly: Raw History Is All You Need",
-      "desc": "Get ahead of the curve with LLM Watch",
-      "link": "https://www.llmwatch.com/p/llm-watch-weekly-raw-history-is-all",
-      "date": "Mon, 07 Dec 2026 12:54:44 GMT",
-      "source": "LLM Watch",
-      "author": "Pascal Biese",
-      "tags": [
-        "LLM"
-      ],
-      "min": 5
-    },
-    {
-      "id": "1k9ove3",
-      "type": "substack",
-      "title": "The Week in AI: Repos & Research",
-      "desc": "Get ahead of the curve with LLM Watch",
-      "link": "https://www.llmwatch.com/p/the-week-in-ai-repos-and-research",
-      "date": "Sun, 29 Nov 2026 19:50:54 GMT",
-      "source": "LLM Watch",
-      "author": "Pascal Biese",
-      "tags": [],
-      "min": 3
-    },
-    {
-      "id": "16u7q0k",
-      "type": "github",
-      "title": "YellowLaborerMarket/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:48:18Z",
-      "source": "GitHub",
-      "author": "YellowLaborerMarket",
-      "tags": [
-        "⭐ 255",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 255
-    },
-    {
-      "id": "n4i63z",
-      "type": "substack",
-      "title": "Fast Alone, Slow Together: How to Unblock Your Agentic SDLC",
-      "desc": "Coding agents made writing code cheap. In most teams the waiting didn&#8217;t go away. It moved to review, to the rulebook, to sign-off and to trust.",
-      "link": "https://www.llmwatch.com/p/fast-alone-slow-together-how-to-unblock",
-      "date": "Fri, 27 Nov 2026 12:50:26 GMT",
-      "source": "LLM Watch",
-      "author": "Pascal Biese",
-      "tags": [
-        "agents"
-      ],
-      "min": 1
-    },
-    {
-      "id": "19mzpnj",
-      "type": "substack",
-      "title": "LLM Watch Weekly: Research, Repos & Releases",
-      "desc": "Get ahead of the curve with LLM Watch",
-      "link": "https://www.llmwatch.com/p/llm-watch-weekly-research-repos-and",
-      "date": "Sun, 22 Nov 2026 15:16:53 GMT",
-      "source": "LLM Watch",
-      "author": "Pascal Biese",
-      "tags": [
-        "LLM"
-      ],
-      "min": 1
-    },
-    {
-      "id": "9zua9v",
-      "type": "substack",
-      "title": "Papers You Should Know About",
-      "desc": "Get ahead of the curve with LLM Watch",
-      "link": "https://www.llmwatch.com/p/papers-you-should-know-about-597",
-      "date": "Sun, 01 Nov 2026 18:03:08 GMT",
-      "source": "LLM Watch",
-      "author": "Pascal Biese",
-      "tags": [],
-      "min": 1
-    },
-    {
-      "id": "13pvnzz",
-      "type": "substack",
-      "title": "A Software Factory Doubled My Claude Code Bill",
-      "desc": "It cost 1.9-2.6x more, but lifted test coverage from about 30% to 70%",
-      "link": "https://www.decodingai.com/p/inngest-vs-langchain-coding-agents-benchmark",
-      "date": "Tue, 01 Dec 2026 06:01:35 GMT",
-      "source": "Decoding AI Mag",
-      "author": "Paul Iusztin",
-      "tags": [],
-      "min": 15
-    },
-    {
-      "id": "1svra8j",
-      "type": "substack",
-      "title": "My AI Setup That Operates My $298,000 Solopreneurship Business",
-      "desc": "The &#8220;Why&#8221; behind my software and knowledge factories",
-      "link": "https://www.decodingai.com/p/my-ai-setup-that-operates-my-solopreneurship-business",
-      "date": "Sat, 28 Nov 2026 16:00:06 GMT",
-      "source": "Decoding AI Mag",
-      "author": "Paul Iusztin",
-      "tags": [],
-      "min": 1
-    },
-    {
-      "id": "c9376m",
-      "type": "github",
-      "title": "weightcashiercupola/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:11Z",
-      "source": "GitHub",
-      "author": "weightcashiercupola",
-      "tags": [
-        "⭐ 254",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 254
-    },
-    {
-      "id": "gkt7wc",
-      "type": "substack",
-      "title": "Inngest vs. LangChain: I Built the Same Long-Running Agent Twice",
-      "desc": "I scored both stacks on 6 dimensions. Which one is the winner?",
-      "link": "https://www.decodingai.com/p/inngest-vs-langchain-durable-agent-stack",
-      "date": "Tue, 24 Nov 2026 06:01:03 GMT",
-      "source": "Decoding AI Mag",
-      "author": "Paul Iusztin",
-      "tags": [
-        "agents"
-      ],
-      "min": 19
-    },
-    {
-      "id": "16tum66",
-      "type": "substack",
-      "title": "Ship Agent Changes Safely in 5 Steps",
-      "desc": "Label your traces and replay every failure.",
-      "link": "https://www.decodingai.com/p/ship-agent-changes-safely",
-      "date": "Thu, 19 Nov 2026 12:02:46 GMT",
-      "source": "Decoding AI Mag",
-      "author": "Paul Iusztin",
-      "tags": [
-        "agents"
-      ],
-      "min": 1
-    },
-    {
-      "id": "165k7iv",
-      "type": "substack",
-      "title": "Build Durable, Secure Long-Running Agents",
-      "desc": "From crashes, throwaway code and surprise bills to a $74.63 run you are proud of",
-      "link": "https://www.decodingai.com/p/build-durable-secure-long-running-agents",
-      "date": "Tue, 17 Nov 2026 07:02:53 GMT",
-      "source": "Decoding AI Mag",
-      "author": "Paul Iusztin",
-      "tags": [
-        "agents"
-      ],
-      "min": 22
-    },
-    {
-      "id": "4z2uiw",
-      "type": "substack",
-      "title": "Don't Let Claude Code Design Your LLM Judges",
-      "desc": "What 28,200 LLM judgments taught me about noise, rubrics, and human calibration",
-      "link": "https://www.decodingai.com/p/write-your-own-llm-judges",
-      "date": "Tue, 10 Nov 2026 12:21:59 GMT",
-      "source": "Decoding AI Mag",
-      "author": "Louis-François Bouchard",
-      "tags": [
-        "LLM"
-      ],
-      "min": 17
-    },
-    {
-      "id": "opt2qx",
-      "type": "substack",
-      "title": "Harness Engineering Roadmap: Claude Code From First Principles",
-      "desc": "The harness took LangChain's agent from outside the top 30 to the top 5",
-      "link": "https://www.decodingai.com/p/claude-code-from-scratch-harness-engineering-roadmap",
-      "date": "Tue, 03 Nov 2026 06:01:13 GMT",
-      "source": "Decoding AI Mag",
-      "author": "Paul Iusztin",
-      "tags": [],
-      "min": 9
-    },
-    {
-      "id": "1s103qp",
-      "type": "github",
-      "title": "WingDataVacuum/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:17Z",
-      "source": "GitHub",
-      "author": "WingDataVacuum",
-      "tags": [
-        "⭐ 252",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 252
-    },
-    {
-      "id": "1t4wxjh",
-      "type": "substack",
-      "title": "Building a Support Chatbot on Amazon Bedrock",
-      "desc": "One search or an AI agent that can search again? I tested both.",
-      "link": "https://www.decodingai.com/p/agentic-rag-vs-single-search-amazon-bedrock",
-      "date": "Sat, 31 Oct 2026 12:03:27 GMT",
-      "source": "Decoding AI Mag",
-      "author": "Marcelo Acosta Cavalero",
-      "tags": [],
-      "min": 9
-    },
     {
       "id": "rm4aw5",
       "type": "chip",
@@ -398,22 +53,6 @@
       "min": 6
     },
     {
-      "id": "15zvp90",
-      "type": "github",
-      "title": "TypeTyrantScheme/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
-      "source": "GitHub",
-      "author": "TypeTyrantScheme",
-      "tags": [
-        "⭐ 252",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 252
-    },
-    {
       "id": "1ukux3s",
       "type": "chip",
       "title": "What I learned from looking at 900 most popular open source AI tools",
@@ -426,6 +65,22 @@
         "open-source"
       ],
       "min": 12
+    },
+    {
+      "id": "39yu5s",
+      "type": "github",
+      "title": "wzc520pyfm/open-intelligent-ui",
+      "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+      "link": "https://github.com/wzc520pyfm/open-intelligent-ui",
+      "date": "2026-11-22T06:22:10Z",
+      "source": "GitHub",
+      "author": "wzc520pyfm",
+      "tags": [
+        "⭐ 488",
+        "TypeScript"
+      ],
+      "min": null,
+      "stars": 488
     },
     {
       "id": "oesf1f",
@@ -464,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "1rnyl5x",
+      "type": "news",
+      "title": "15 Shocking AI Updates December 2026: NSA&#8217;s Encryption Alarm, a Deleted Cloudflare Tweet, Anthropic&#8217;s Pause, Amazon&#8217;s Ergo &#038; More",
+      "desc": "The AI updates December 2026 has delivered so far read like a stress test for the entire industry. In the first week alone, the NSA and eight tech giants urged the world to move to post-quantum encryption. A CEO deleted a post that helped shake the crypto market, and two rival labs publicly asked fo",
+      "link": "https://imfounder.com/science-tech/ai/ai-updates-december-2026/",
+      "date": "Tue, 08 Dec 2026 08:30:57 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [],
+      "min": 9
+    },
+    {
       "id": "19244sj",
       "type": "news",
       "title": "One App to Feed Them All: The $17 Billion DoorDash–Instacart Deal",
@@ -476,20 +143,20 @@
       "min": 8
     },
     {
-      "id": "18ss48h",
+      "id": "16u7q0k",
       "type": "github",
-      "title": "TurtleReside/Gemini-Config-Checker-",
+      "title": "YellowLaborerMarket/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/TurtleReside/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
+      "link": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:48:18Z",
       "source": "GitHub",
-      "author": "TurtleReside",
+      "author": "YellowLaborerMarket",
       "tags": [
-        "⭐ 252",
-        "Go"
+        "⭐ 255",
+        "Makefile"
       ],
       "min": null,
-      "stars": 252
+      "stars": 255
     },
     {
       "id": "rsrmpy",
@@ -554,20 +221,20 @@
       "min": 8
     },
     {
-      "id": "13tc3ak",
+      "id": "c9376m",
       "type": "github",
-      "title": "WharfBoulderColander/Gemini-Config-Checker-",
+      "title": "weightcashiercupola/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:12Z",
+      "link": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:11Z",
       "source": "GitHub",
-      "author": "WharfBoulderColander",
+      "author": "weightcashiercupola",
       "tags": [
-        "⭐ 252",
+        "⭐ 254",
         "Makefile"
       ],
       "min": null,
-      "stars": 252
+      "stars": 254
     },
     {
       "id": "1094ycu",
@@ -584,19 +251,52 @@
       "min": 13
     },
     {
-      "id": "1y4i7um",
-      "type": "news",
-      "title": "Cyber Monday 2026: 7 Powerful Trends That Will Transform the Future of E-Commerce",
-      "desc": "Cyber Monday 2026 is about much more than discounted smartphones, laptops, fashion and household products. It represents a fundamental transformation in how consumers discover, evaluate and purchase products, how businesses compete for customer attention, and how artificial intelligence is redefinin",
-      "link": "https://imfounder.com/lifestyle/cyber-monday-2026-future-of-ecommerce/",
-      "date": "Sun, 29 Nov 2026 14:34:53 +0000",
-      "source": "IM Founder",
-      "author": "Editor",
+      "id": "1s103qp",
+      "type": "github",
+      "title": "WingDataVacuum/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:17Z",
+      "source": "GitHub",
+      "author": "WingDataVacuum",
       "tags": [
-        "agents",
-        "transformers"
+        "⭐ 252",
+        "Makefile"
       ],
-      "min": 16
+      "min": null,
+      "stars": 252
+    },
+    {
+      "id": "15zvp90",
+      "type": "github",
+      "title": "TypeTyrantScheme/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:04Z",
+      "source": "GitHub",
+      "author": "TypeTyrantScheme",
+      "tags": [
+        "⭐ 252",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 252
+    },
+    {
+      "id": "18ss48h",
+      "type": "github",
+      "title": "TurtleReside/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/TurtleReside/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:04Z",
+      "source": "GitHub",
+      "author": "TurtleReside",
+      "tags": [
+        "⭐ 252",
+        "Go"
+      ],
+      "min": null,
+      "stars": 252
     },
     {
       "id": "18c5ohh",
@@ -607,6 +307,22 @@
       "date": "2026-11-15T16:46:05Z",
       "source": "GitHub",
       "author": "Visionbeyondtrack",
+      "tags": [
+        "⭐ 252",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 252
+    },
+    {
+      "id": "1q6xb1z",
+      "type": "github",
+      "title": "WindGatorRise37/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:17Z",
+      "source": "GitHub",
+      "author": "WindGatorRise37",
       "tags": [
         "⭐ 252",
         "Makefile"
