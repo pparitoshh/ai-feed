@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:36:10.928Z",
+  "generatedAt": "2026-12-09T19:54:43.616Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 488",
+        "⭐ 576",
         "TypeScript"
       ],
       "min": null,
-      "stars": 488
+      "stars": 576
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "f56040",
+      "type": "news",
+      "title": "Biggest Startup Failures in 2026: 10 Brutal Founder Lessons From Collapses and Pivots",
+      "desc": "Biggest startup failures 2026 are not a rumor in venture circles. They are a measurable wave. SimpleClosure, a platform that helps founders wind companies down, told Crunchbase News that it saw 2.6 times more companies close in Q1 2026 than in Q1 2025. Yet capital did not vanish. Carta reported that",
+      "link": "https://imfounder.com/entrepreneurship/biggest-startup-failures-2026/",
+      "date": "Wed, 09 Dec 2026 10:00:00 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [],
+      "min": 12
+    },
+    {
       "id": "1rnyl5x",
       "type": "news",
       "title": "15 Shocking AI Updates December 2026: NSA&#8217;s Encryption Alarm, a Deleted Cloudflare Tweet, Anthropic&#8217;s Pause, Amazon&#8217;s Ergo &#038; More",
@@ -129,18 +141,6 @@
       "author": "Taranjeet Slatch",
       "tags": [],
       "min": 9
-    },
-    {
-      "id": "19244sj",
-      "type": "news",
-      "title": "One App to Feed Them All: The $17 Billion DoorDash–Instacart Deal",
-      "desc": "Four Democratic senators say DoorDash’s bid for Instacart appears to violate antitrust law. For the people who buy, sell, and deliver food, the question is what choices they would still have if the deal goes through. Open a delivery app after work and you can get a burrito, a bag of groceries, or bo",
-      "link": "https://imfounder.com/entrepreneurship/doordash-instacart-merger/",
-      "date": "Mon, 07 Dec 2026 10:31:21 +0000",
-      "source": "IM Founder",
-      "author": "Renée Tomato",
-      "tags": [],
-      "min": 8
     },
     {
       "id": "16u7q0k",
@@ -157,6 +157,18 @@
       ],
       "min": null,
       "stars": 255
+    },
+    {
+      "id": "19244sj",
+      "type": "news",
+      "title": "One App to Feed Them All: The $17 Billion DoorDash–Instacart Deal",
+      "desc": "Four Democratic senators say DoorDash’s bid for Instacart appears to violate antitrust law. For the people who buy, sell, and deliver food, the question is what choices they would still have if the deal goes through. Open a delivery app after work and you can get a burrito, a bag of groceries, or bo",
+      "link": "https://imfounder.com/entrepreneurship/doordash-instacart-merger/",
+      "date": "Mon, 07 Dec 2026 10:31:21 +0000",
+      "source": "IM Founder",
+      "author": "Renée Tomato",
+      "tags": [],
+      "min": 8
     },
     {
       "id": "rsrmpy",
@@ -209,18 +221,6 @@
       "min": 11
     },
     {
-      "id": "1qf0j3l",
-      "type": "news",
-      "title": "Lucid Motors Collapse: 5 Brutal Lessons From a $90B Crash",
-      "desc": "Lucid Motors&#160;was supposed to be the company that beat Tesla at its own game. It had a brilliant engineer, a stunning luxury sedan and a Wall Street audience that believed every word. At its peak in November 2021, investors valued it at roughly&#160;$91 billion, more than Ford and close to Gener",
-      "link": "https://imfounder.com/entrepreneurship/startup-case-studies/lucid-motors-collapse-lessons/",
-      "date": "Tue, 01 Dec 2026 13:24:29 +0000",
-      "source": "IM Founder",
-      "author": "Neha Slatch",
-      "tags": [],
-      "min": 8
-    },
-    {
       "id": "c9376m",
       "type": "github",
       "title": "weightcashiercupola/Gemini-Config-Checker-",
@@ -237,18 +237,16 @@
       "stars": 254
     },
     {
-      "id": "1094ycu",
+      "id": "1qf0j3l",
       "type": "news",
-      "title": "The Trillion-Dollar Food Pipeline, Part IV: Follow the Money From Farm to Fortune",
-      "desc": "The final installment of IMFounder&#8217;s investigation follows the food dollar beyond farms, ports and shipping lanes—and into the financial statements of the corporations that process, distribute, manufacture and sell what the world eats. A farmer grows the crop. A merchant buys it. A terminal lo",
-      "link": "https://imfounder.com/entrepreneurship/business/food-supply-chain-profits-part-4/",
-      "date": "Mon, 30 Nov 2026 09:17:00 +0000",
+      "title": "Lucid Motors Collapse: 5 Brutal Lessons From a $90B Crash",
+      "desc": "Lucid Motors&#160;was supposed to be the company that beat Tesla at its own game. It had a brilliant engineer, a stunning luxury sedan and a Wall Street audience that believed every word. At its peak in November 2021, investors valued it at roughly&#160;$91 billion, more than Ford and close to Gener",
+      "link": "https://imfounder.com/entrepreneurship/startup-case-studies/lucid-motors-collapse-lessons/",
+      "date": "Tue, 01 Dec 2026 13:24:29 +0000",
       "source": "IM Founder",
-      "author": "Renée Tomato",
-      "tags": [
-        "distributed"
-      ],
-      "min": 13
+      "author": "Neha Slatch",
+      "tags": [],
+      "min": 8
     },
     {
       "id": "1s103qp",
@@ -299,30 +297,30 @@
       "stars": 252
     },
     {
-      "id": "18c5ohh",
+      "id": "19ixfq1",
       "type": "github",
-      "title": "Visionbeyondtrack/Gemini-Config-Checker-",
+      "title": "Violetnyudress/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:05Z",
+      "link": "https://github.com/Violetnyudress/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:04Z",
       "source": "GitHub",
-      "author": "Visionbeyondtrack",
+      "author": "Violetnyudress",
       "tags": [
         "⭐ 252",
-        "Makefile"
+        "Go"
       ],
       "min": null,
       "stars": 252
     },
     {
-      "id": "1q6xb1z",
+      "id": "34vg6r",
       "type": "github",
-      "title": "WindGatorRise37/Gemini-Config-Checker-",
+      "title": "WinnerSpecialist/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
+      "link": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
       "date": "2026-11-15T16:47:17Z",
       "source": "GitHub",
-      "author": "WindGatorRise37",
+      "author": "WinnerSpecialist",
       "tags": [
         "⭐ 252",
         "Makefile"
