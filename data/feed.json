@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:54:43.616Z",
+  "generatedAt": "2026-12-10T21:55:10.907Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 576",
+        "⭐ 617",
         "TypeScript"
       ],
       "min": null,
-      "stars": 576
+      "stars": 617
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,20 @@
       "min": 30
     },
     {
+      "id": "28pfgp",
+      "type": "news",
+      "title": "2027 Tech Predictions: 7 Powerful Bets Backed by Data and 5 Shocking Hype Traps to Doubt",
+      "desc": "2027 tech predictions are everywhere right now, and nearly all of them sound equally certain. One executive says your systems will learn to defend themselves. One investor says close to a third of online shopping will be run by software agents. A carmaker’s CEO says robots will soon do household cho",
+      "link": "https://imfounder.com/science-tech/2027-tech-predictions/",
+      "date": "Thu, 10 Dec 2026 09:10:22 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [
+        "agents"
+      ],
+      "min": 11
+    },
+    {
       "id": "f56040",
       "type": "news",
       "title": "Biggest Startup Failures in 2026: 10 Brutal Founder Lessons From Collapses and Pivots",
@@ -129,18 +143,6 @@
       "author": "Editor",
       "tags": [],
       "min": 12
-    },
-    {
-      "id": "1rnyl5x",
-      "type": "news",
-      "title": "15 Shocking AI Updates December 2026: NSA&#8217;s Encryption Alarm, a Deleted Cloudflare Tweet, Anthropic&#8217;s Pause, Amazon&#8217;s Ergo &#038; More",
-      "desc": "The AI updates December 2026 has delivered so far read like a stress test for the entire industry. In the first week alone, the NSA and eight tech giants urged the world to move to post-quantum encryption. A CEO deleted a post that helped shake the crypto market, and two rival labs publicly asked fo",
-      "link": "https://imfounder.com/science-tech/ai/ai-updates-december-2026/",
-      "date": "Tue, 08 Dec 2026 08:30:57 +0000",
-      "source": "IM Founder",
-      "author": "Taranjeet Slatch",
-      "tags": [],
-      "min": 9
     },
     {
       "id": "16u7q0k",
@@ -157,6 +159,18 @@
       ],
       "min": null,
       "stars": 255
+    },
+    {
+      "id": "1rnyl5x",
+      "type": "news",
+      "title": "15 Shocking AI Updates December 2026: NSA&#8217;s Encryption Alarm, a Deleted Cloudflare Tweet, Anthropic&#8217;s Pause, Amazon&#8217;s Ergo &#038; More",
+      "desc": "The AI updates December 2026 has delivered so far read like a stress test for the entire industry. In the first week alone, the NSA and eight tech giants urged the world to move to post-quantum encryption. A CEO deleted a post that helped shake the crypto market, and two rival labs publicly asked fo",
+      "link": "https://imfounder.com/science-tech/ai/ai-updates-december-2026/",
+      "date": "Tue, 08 Dec 2026 08:30:57 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [],
+      "min": 9
     },
     {
       "id": "19244sj",
@@ -209,18 +223,6 @@
       "min": 11
     },
     {
-      "id": "zq0igs",
-      "type": "news",
-      "title": "Government Startup Grants: 63 Powerful Ways to Win Free Funding in the US and Canada",
-      "desc": "Government startup grants are among the few funding sources that ask for no equity, no repayment and no board seat. They are also among the least understood. Founders in the United States and Canada leave real money on the table because they assume grants are only for nonprofits, or because they can",
-      "link": "https://imfounder.com/entrepreneurship/funding-finance/government-startup-grants-us-canada/",
-      "date": "Wed, 02 Dec 2026 10:00:00 +0000",
-      "source": "IM Founder",
-      "author": "Taranjeet Slatch",
-      "tags": [],
-      "min": 11
-    },
-    {
       "id": "c9376m",
       "type": "github",
       "title": "weightcashiercupola/Gemini-Config-Checker-",
@@ -237,16 +239,16 @@
       "stars": 254
     },
     {
-      "id": "1qf0j3l",
+      "id": "zq0igs",
       "type": "news",
-      "title": "Lucid Motors Collapse: 5 Brutal Lessons From a $90B Crash",
-      "desc": "Lucid Motors&#160;was supposed to be the company that beat Tesla at its own game. It had a brilliant engineer, a stunning luxury sedan and a Wall Street audience that believed every word. At its peak in November 2021, investors valued it at roughly&#160;$91 billion, more than Ford and close to Gener",
-      "link": "https://imfounder.com/entrepreneurship/startup-case-studies/lucid-motors-collapse-lessons/",
-      "date": "Tue, 01 Dec 2026 13:24:29 +0000",
+      "title": "Government Startup Grants: 63 Powerful Ways to Win Free Funding in the US and Canada",
+      "desc": "Government startup grants are among the few funding sources that ask for no equity, no repayment and no board seat. They are also among the least understood. Founders in the United States and Canada leave real money on the table because they assume grants are only for nonprofits, or because they can",
+      "link": "https://imfounder.com/entrepreneurship/funding-finance/government-startup-grants-us-canada/",
+      "date": "Wed, 02 Dec 2026 10:00:00 +0000",
       "source": "IM Founder",
-      "author": "Neha Slatch",
+      "author": "Taranjeet Slatch",
       "tags": [],
-      "min": 8
+      "min": 11
     },
     {
       "id": "1s103qp",
@@ -313,14 +315,14 @@
       "stars": 252
     },
     {
-      "id": "34vg6r",
+      "id": "18c5ohh",
       "type": "github",
-      "title": "WinnerSpecialist/Gemini-Config-Checker-",
+      "title": "Visionbeyondtrack/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:17Z",
+      "link": "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:05Z",
       "source": "GitHub",
-      "author": "WinnerSpecialist",
+      "author": "Visionbeyondtrack",
       "tags": [
         "⭐ 252",
         "Makefile"
