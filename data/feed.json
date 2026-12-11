@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:55:10.907Z",
+  "generatedAt": "2026-12-11T22:48:21.334Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 617",
+        "⭐ 631",
         "TypeScript"
       ],
       "min": null,
-      "stars": 617
+      "stars": 631
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,20 @@
       "min": 30
     },
     {
+      "id": "pmzwga",
+      "type": "news",
+      "title": "The Bodega Rule: What USDA&#8217;s SNAP Stocking Standards Mean for Small Stores",
+      "desc": "A nationwide extension gives independent retailers more time to meet USDA’s new SNAP stocking standards. The work starts with the next distributor order and a decision about what they can afford to keep on the shelf. Under USDA’s new rule, stores that qualify for the Supplemental Nutrition Assistanc",
+      "link": "https://imfounder.com/entrepreneurship/snap-stocking-standards/",
+      "date": "Fri, 11 Dec 2026 11:36:06 +0000",
+      "source": "IM Founder",
+      "author": "Renée Tomato",
+      "tags": [
+        "distributed"
+      ],
+      "min": 7
+    },
+    {
       "id": "28pfgp",
       "type": "news",
       "title": "2027 Tech Predictions: 7 Powerful Bets Backed by Data and 5 Shocking Hype Traps to Doubt",
@@ -131,18 +145,6 @@
         "agents"
       ],
       "min": 11
-    },
-    {
-      "id": "f56040",
-      "type": "news",
-      "title": "Biggest Startup Failures in 2026: 10 Brutal Founder Lessons From Collapses and Pivots",
-      "desc": "Biggest startup failures 2026 are not a rumor in venture circles. They are a measurable wave. SimpleClosure, a platform that helps founders wind companies down, told Crunchbase News that it saw 2.6 times more companies close in Q1 2026 than in Q1 2025. Yet capital did not vanish. Carta reported that",
-      "link": "https://imfounder.com/entrepreneurship/biggest-startup-failures-2026/",
-      "date": "Wed, 09 Dec 2026 10:00:00 +0000",
-      "source": "IM Founder",
-      "author": "Editor",
-      "tags": [],
-      "min": 12
     },
     {
       "id": "16u7q0k",
@@ -159,6 +161,18 @@
       ],
       "min": null,
       "stars": 255
+    },
+    {
+      "id": "f56040",
+      "type": "news",
+      "title": "Biggest Startup Failures in 2026: 10 Brutal Founder Lessons From Collapses and Pivots",
+      "desc": "Biggest startup failures 2026 are not a rumor in venture circles. They are a measurable wave. SimpleClosure, a platform that helps founders wind companies down, told Crunchbase News that it saw 2.6 times more companies close in Q1 2026 than in Q1 2025. Yet capital did not vanish. Carta reported that",
+      "link": "https://imfounder.com/entrepreneurship/biggest-startup-failures-2026/",
+      "date": "Wed, 09 Dec 2026 10:00:00 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [],
+      "min": 12
     },
     {
       "id": "1rnyl5x",
@@ -211,18 +225,6 @@
       "min": 9
     },
     {
-      "id": "pimh89",
-      "type": "news",
-      "title": "Disney Almost Let Fans Make AI Star Wars Edits. Who Was Getting Paid?",
-      "desc": "Disney&#8217;s $1 billion Sora deal never closed. Now a TikTok creator program is bringing fan videos to Disney+, and the public terms still don&#8217;t say whether the fans get paid. $1 billion proposed equity investment &#124; 200+ characters in the proposed license &#124; $0 exchanged, according ",
-      "link": "https://imfounder.com/entrepreneurship/business/disney-tiktok-deal-creator-compensation/",
-      "date": "Thu, 03 Dec 2026 10:00:00 +0000",
-      "source": "IM Founder",
-      "author": "Renée Tomato",
-      "tags": [],
-      "min": 11
-    },
-    {
       "id": "c9376m",
       "type": "github",
       "title": "weightcashiercupola/Gemini-Config-Checker-",
@@ -239,16 +241,32 @@
       "stars": 254
     },
     {
-      "id": "zq0igs",
+      "id": "pimh89",
       "type": "news",
-      "title": "Government Startup Grants: 63 Powerful Ways to Win Free Funding in the US and Canada",
-      "desc": "Government startup grants are among the few funding sources that ask for no equity, no repayment and no board seat. They are also among the least understood. Founders in the United States and Canada leave real money on the table because they assume grants are only for nonprofits, or because they can",
-      "link": "https://imfounder.com/entrepreneurship/funding-finance/government-startup-grants-us-canada/",
-      "date": "Wed, 02 Dec 2026 10:00:00 +0000",
+      "title": "Disney Almost Let Fans Make AI Star Wars Edits. Who Was Getting Paid?",
+      "desc": "Disney&#8217;s $1 billion Sora deal never closed. Now a TikTok creator program is bringing fan videos to Disney+, and the public terms still don&#8217;t say whether the fans get paid. $1 billion proposed equity investment &#124; 200+ characters in the proposed license &#124; $0 exchanged, according ",
+      "link": "https://imfounder.com/entrepreneurship/business/disney-tiktok-deal-creator-compensation/",
+      "date": "Thu, 03 Dec 2026 10:00:00 +0000",
       "source": "IM Founder",
-      "author": "Taranjeet Slatch",
+      "author": "Renée Tomato",
       "tags": [],
       "min": 11
+    },
+    {
+      "id": "csmh99",
+      "type": "github",
+      "title": "WireProvostPucker/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:48:15Z",
+      "source": "GitHub",
+      "author": "WireProvostPucker",
+      "tags": [
+        "⭐ 253",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 253
     },
     {
       "id": "1s103qp",
@@ -291,22 +309,6 @@
       "date": "2026-11-15T16:46:04Z",
       "source": "GitHub",
       "author": "TurtleReside",
-      "tags": [
-        "⭐ 252",
-        "Go"
-      ],
-      "min": null,
-      "stars": 252
-    },
-    {
-      "id": "19ixfq1",
-      "type": "github",
-      "title": "Violetnyudress/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/Violetnyudress/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
-      "source": "GitHub",
-      "author": "Violetnyudress",
       "tags": [
         "⭐ 252",
         "Go"
