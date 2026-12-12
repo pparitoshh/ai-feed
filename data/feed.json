@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:48:21.334Z",
+  "generatedAt": "2026-12-12T21:29:52.192Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 631",
+        "⭐ 644",
         "TypeScript"
       ],
       "min": null,
-      "stars": 631
+      "stars": 644
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "10550ge",
+      "type": "news",
+      "title": "7 Scary Ways the TRACE Act Could Track AI Users",
+      "desc": "The TRACE Act could end anonymous AI downloads in the United States. Introduced on December 9, 2026, this bipartisan House bill would make sites like Hugging Face and GitHub verify who you are before you download certain powerful AI models. If you have ever pulled Qwen or DeepSeek onto your laptop w",
+      "link": "https://imfounder.com/science-tech/ai/trace-act-kyc-ai-model-downloads/",
+      "date": "Sat, 12 Dec 2026 08:59:39 +0000",
+      "source": "IM Founder",
+      "author": "Many Mcglon",
+      "tags": [],
+      "min": 10
+    },
+    {
       "id": "pmzwga",
       "type": "news",
       "title": "The Bodega Rule: What USDA&#8217;s SNAP Stocking Standards Mean for Small Stores",
@@ -131,20 +143,6 @@
         "distributed"
       ],
       "min": 7
-    },
-    {
-      "id": "28pfgp",
-      "type": "news",
-      "title": "2027 Tech Predictions: 7 Powerful Bets Backed by Data and 5 Shocking Hype Traps to Doubt",
-      "desc": "2027 tech predictions are everywhere right now, and nearly all of them sound equally certain. One executive says your systems will learn to defend themselves. One investor says close to a third of online shopping will be run by software agents. A carmaker’s CEO says robots will soon do household cho",
-      "link": "https://imfounder.com/science-tech/2027-tech-predictions/",
-      "date": "Thu, 10 Dec 2026 09:10:22 +0000",
-      "source": "IM Founder",
-      "author": "Editor",
-      "tags": [
-        "agents"
-      ],
-      "min": 11
     },
     {
       "id": "16u7q0k",
@@ -161,6 +159,20 @@
       ],
       "min": null,
       "stars": 255
+    },
+    {
+      "id": "28pfgp",
+      "type": "news",
+      "title": "2027 Tech Predictions: 7 Powerful Bets Backed by Data and 5 Shocking Hype Traps to Doubt",
+      "desc": "2027 tech predictions are everywhere right now, and nearly all of them sound equally certain. One executive says your systems will learn to defend themselves. One investor says close to a third of online shopping will be run by software agents. A carmaker’s CEO says robots will soon do household cho",
+      "link": "https://imfounder.com/science-tech/2027-tech-predictions/",
+      "date": "Thu, 10 Dec 2026 09:10:22 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [
+        "agents"
+      ],
+      "min": 11
     },
     {
       "id": "f56040",
@@ -213,18 +225,6 @@
       "min": 11
     },
     {
-      "id": "1l3v3hj",
-      "type": "news",
-      "title": "Biggest Startup Funding Rounds 2026: 12 Shocking Deals and Exits That Rewrote Venture Capital",
-      "desc": "The biggest startup funding rounds 2026 has produced are not just larger than anything before them. They have changed what a &#8220;startup&#8221; is. Crunchbase counted a record $510 billion in global venture funding in the first half of the year, already more than the roughly $440 billion invested",
-      "link": "https://imfounder.com/science-tech/ai/biggest-startup-funding-rounds-2026/",
-      "date": "Fri, 04 Dec 2026 13:37:29 +0000",
-      "source": "IM Founder",
-      "author": "Kirat Singh",
-      "tags": [],
-      "min": 9
-    },
-    {
       "id": "c9376m",
       "type": "github",
       "title": "weightcashiercupola/Gemini-Config-Checker-",
@@ -241,16 +241,16 @@
       "stars": 254
     },
     {
-      "id": "pimh89",
+      "id": "1l3v3hj",
       "type": "news",
-      "title": "Disney Almost Let Fans Make AI Star Wars Edits. Who Was Getting Paid?",
-      "desc": "Disney&#8217;s $1 billion Sora deal never closed. Now a TikTok creator program is bringing fan videos to Disney+, and the public terms still don&#8217;t say whether the fans get paid. $1 billion proposed equity investment &#124; 200+ characters in the proposed license &#124; $0 exchanged, according ",
-      "link": "https://imfounder.com/entrepreneurship/business/disney-tiktok-deal-creator-compensation/",
-      "date": "Thu, 03 Dec 2026 10:00:00 +0000",
+      "title": "Biggest Startup Funding Rounds 2026: 12 Shocking Deals and Exits That Rewrote Venture Capital",
+      "desc": "The biggest startup funding rounds 2026 has produced are not just larger than anything before them. They have changed what a &#8220;startup&#8221; is. Crunchbase counted a record $510 billion in global venture funding in the first half of the year, already more than the roughly $440 billion invested",
+      "link": "https://imfounder.com/science-tech/ai/biggest-startup-funding-rounds-2026/",
+      "date": "Fri, 04 Dec 2026 13:37:29 +0000",
       "source": "IM Founder",
-      "author": "Renée Tomato",
+      "author": "Kirat Singh",
       "tags": [],
-      "min": 11
+      "min": 9
     },
     {
       "id": "csmh99",
@@ -317,17 +317,17 @@
       "stars": 252
     },
     {
-      "id": "18c5ohh",
+      "id": "19ixfq1",
       "type": "github",
-      "title": "Visionbeyondtrack/Gemini-Config-Checker-",
+      "title": "Violetnyudress/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:05Z",
+      "link": "https://github.com/Violetnyudress/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:04Z",
       "source": "GitHub",
-      "author": "Visionbeyondtrack",
+      "author": "Violetnyudress",
       "tags": [
         "⭐ 252",
-        "Makefile"
+        "Go"
       ],
       "min": null,
       "stars": 252
