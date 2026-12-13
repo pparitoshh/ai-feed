@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:29:52.192Z",
+  "generatedAt": "2026-12-13T20:51:36.231Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 644",
+        "⭐ 657",
         "TypeScript"
       ],
       "min": null,
-      "stars": 644
+      "stars": 657
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "1r3r62p",
+      "type": "news",
+      "title": "Holiday Outfit Ideas: 9 Stunning Looks for Office Parties and Networking Events",
+      "desc": "Holiday outfit ideas for office parties and networking events should accomplish more than simply making you look fashionable. The holiday season brings an exciting calendar of corporate celebrations, Christmas parties, executive dinners, startup networking events and year-end award ceremonies. While",
+      "link": "https://imfounder.com/lifestyle/holiday-outfit-ideas/",
+      "date": "Sun, 13 Dec 2026 16:06:46 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [],
+      "min": 15
+    },
+    {
       "id": "10550ge",
       "type": "news",
       "title": "7 Scary Ways the TRACE Act Could Track AI Users",
@@ -129,20 +141,6 @@
       "author": "Many Mcglon",
       "tags": [],
       "min": 10
-    },
-    {
-      "id": "pmzwga",
-      "type": "news",
-      "title": "The Bodega Rule: What USDA&#8217;s SNAP Stocking Standards Mean for Small Stores",
-      "desc": "A nationwide extension gives independent retailers more time to meet USDA’s new SNAP stocking standards. The work starts with the next distributor order and a decision about what they can afford to keep on the shelf. Under USDA’s new rule, stores that qualify for the Supplemental Nutrition Assistanc",
-      "link": "https://imfounder.com/entrepreneurship/snap-stocking-standards/",
-      "date": "Fri, 11 Dec 2026 11:36:06 +0000",
-      "source": "IM Founder",
-      "author": "Renée Tomato",
-      "tags": [
-        "distributed"
-      ],
-      "min": 7
     },
     {
       "id": "16u7q0k",
@@ -159,6 +157,20 @@
       ],
       "min": null,
       "stars": 255
+    },
+    {
+      "id": "pmzwga",
+      "type": "news",
+      "title": "The Bodega Rule: What USDA&#8217;s SNAP Stocking Standards Mean for Small Stores",
+      "desc": "A nationwide extension gives independent retailers more time to meet USDA’s new SNAP stocking standards. The work starts with the next distributor order and a decision about what they can afford to keep on the shelf. Under USDA’s new rule, stores that qualify for the Supplemental Nutrition Assistanc",
+      "link": "https://imfounder.com/entrepreneurship/snap-stocking-standards/",
+      "date": "Fri, 11 Dec 2026 11:36:06 +0000",
+      "source": "IM Founder",
+      "author": "Renée Tomato",
+      "tags": [
+        "distributed"
+      ],
+      "min": 7
     },
     {
       "id": "28pfgp",
@@ -211,20 +223,6 @@
       "min": 8
     },
     {
-      "id": "rsrmpy",
-      "type": "news",
-      "title": "Cozy Home Office Upgrades: 11 Powerful Winter Wins",
-      "desc": "Cozy home office upgrades are the cheapest productivity investment most remote workers and founders never make. Every December the pattern repeats. Days shrink, the room gets colder, the chair feels worse, and the laptop you crushed deadlines on in July suddenly feels like a punishment. I treat a wo",
-      "link": "https://imfounder.com/lifestyle/cozy-home-office-upgrades-winter/",
-      "date": "Sat, 05 Dec 2026 10:09:00 +0000",
-      "source": "IM Founder",
-      "author": "Oliver Timbrell",
-      "tags": [
-        "mlops"
-      ],
-      "min": 11
-    },
-    {
       "id": "c9376m",
       "type": "github",
       "title": "weightcashiercupola/Gemini-Config-Checker-",
@@ -241,16 +239,18 @@
       "stars": 254
     },
     {
-      "id": "1l3v3hj",
+      "id": "rsrmpy",
       "type": "news",
-      "title": "Biggest Startup Funding Rounds 2026: 12 Shocking Deals and Exits That Rewrote Venture Capital",
-      "desc": "The biggest startup funding rounds 2026 has produced are not just larger than anything before them. They have changed what a &#8220;startup&#8221; is. Crunchbase counted a record $510 billion in global venture funding in the first half of the year, already more than the roughly $440 billion invested",
-      "link": "https://imfounder.com/science-tech/ai/biggest-startup-funding-rounds-2026/",
-      "date": "Fri, 04 Dec 2026 13:37:29 +0000",
+      "title": "Cozy Home Office Upgrades: 11 Powerful Winter Wins",
+      "desc": "Cozy home office upgrades are the cheapest productivity investment most remote workers and founders never make. Every December the pattern repeats. Days shrink, the room gets colder, the chair feels worse, and the laptop you crushed deadlines on in July suddenly feels like a punishment. I treat a wo",
+      "link": "https://imfounder.com/lifestyle/cozy-home-office-upgrades-winter/",
+      "date": "Sat, 05 Dec 2026 10:09:00 +0000",
       "source": "IM Founder",
-      "author": "Kirat Singh",
-      "tags": [],
-      "min": 9
+      "author": "Oliver Timbrell",
+      "tags": [
+        "mlops"
+      ],
+      "min": 11
     },
     {
       "id": "csmh99",
@@ -317,17 +317,17 @@
       "stars": 252
     },
     {
-      "id": "19ixfq1",
+      "id": "1q6xb1z",
       "type": "github",
-      "title": "Violetnyudress/Gemini-Config-Checker-",
+      "title": "WindGatorRise37/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/Violetnyudress/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
+      "link": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:17Z",
       "source": "GitHub",
-      "author": "Violetnyudress",
+      "author": "WindGatorRise37",
       "tags": [
         "⭐ 252",
-        "Go"
+        "Makefile"
       ],
       "min": null,
       "stars": 252
