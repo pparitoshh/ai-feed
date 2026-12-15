@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:51:36.231Z",
+  "generatedAt": "2026-12-15T00:22:52.333Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 657",
+        "⭐ 672",
         "TypeScript"
       ],
       "min": null,
-      "stars": 657
+      "stars": 672
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "wsis7j",
+      "type": "news",
+      "title": "December 2026 Tech News: 12 Powerful Breakthroughs and Shocking Industry Shifts",
+      "desc": "December 2026 tech news is delivering an extraordinary combination of technological breakthroughs, corporate transformations, cybersecurity threats and investment opportunities. While the technology industry traditionally slows down toward the end of the year, December has already produced developme",
+      "link": "https://imfounder.com/science-tech/december-2026-tech-news/",
+      "date": "Mon, 14 Dec 2026 12:04:14 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [],
+      "min": 16
+    },
+    {
       "id": "1r3r62p",
       "type": "news",
       "title": "Holiday Outfit Ideas: 9 Stunning Looks for Office Parties and Networking Events",
@@ -129,18 +141,6 @@
       "author": "Editor",
       "tags": [],
       "min": 15
-    },
-    {
-      "id": "10550ge",
-      "type": "news",
-      "title": "7 Scary Ways the TRACE Act Could Track AI Users",
-      "desc": "The TRACE Act could end anonymous AI downloads in the United States. Introduced on December 9, 2026, this bipartisan House bill would make sites like Hugging Face and GitHub verify who you are before you download certain powerful AI models. If you have ever pulled Qwen or DeepSeek onto your laptop w",
-      "link": "https://imfounder.com/science-tech/ai/trace-act-kyc-ai-model-downloads/",
-      "date": "Sat, 12 Dec 2026 08:59:39 +0000",
-      "source": "IM Founder",
-      "author": "Many Mcglon",
-      "tags": [],
-      "min": 10
     },
     {
       "id": "16u7q0k",
@@ -157,6 +157,18 @@
       ],
       "min": null,
       "stars": 255
+    },
+    {
+      "id": "10550ge",
+      "type": "news",
+      "title": "7 Scary Ways the TRACE Act Could Track AI Users",
+      "desc": "The TRACE Act could end anonymous AI downloads in the United States. Introduced on December 9, 2026, this bipartisan House bill would make sites like Hugging Face and GitHub verify who you are before you download certain powerful AI models. If you have ever pulled Qwen or DeepSeek onto your laptop w",
+      "link": "https://imfounder.com/science-tech/ai/trace-act-kyc-ai-model-downloads/",
+      "date": "Sat, 12 Dec 2026 08:59:39 +0000",
+      "source": "IM Founder",
+      "author": "Many Mcglon",
+      "tags": [],
+      "min": 10
     },
     {
       "id": "pmzwga",
@@ -211,18 +223,6 @@
       "min": 9
     },
     {
-      "id": "19244sj",
-      "type": "news",
-      "title": "One App to Feed Them All: The $17 Billion DoorDash–Instacart Deal",
-      "desc": "Four Democratic senators say DoorDash’s bid for Instacart appears to violate antitrust law. For the people who buy, sell, and deliver food, the question is what choices they would still have if the deal goes through. Open a delivery app after work and you can get a burrito, a bag of groceries, or bo",
-      "link": "https://imfounder.com/entrepreneurship/doordash-instacart-merger/",
-      "date": "Mon, 07 Dec 2026 10:31:21 +0000",
-      "source": "IM Founder",
-      "author": "Renée Tomato",
-      "tags": [],
-      "min": 8
-    },
-    {
       "id": "c9376m",
       "type": "github",
       "title": "weightcashiercupola/Gemini-Config-Checker-",
@@ -239,18 +239,16 @@
       "stars": 254
     },
     {
-      "id": "rsrmpy",
+      "id": "19244sj",
       "type": "news",
-      "title": "Cozy Home Office Upgrades: 11 Powerful Winter Wins",
-      "desc": "Cozy home office upgrades are the cheapest productivity investment most remote workers and founders never make. Every December the pattern repeats. Days shrink, the room gets colder, the chair feels worse, and the laptop you crushed deadlines on in July suddenly feels like a punishment. I treat a wo",
-      "link": "https://imfounder.com/lifestyle/cozy-home-office-upgrades-winter/",
-      "date": "Sat, 05 Dec 2026 10:09:00 +0000",
+      "title": "One App to Feed Them All: The $17 Billion DoorDash–Instacart Deal",
+      "desc": "Four Democratic senators say DoorDash’s bid for Instacart appears to violate antitrust law. For the people who buy, sell, and deliver food, the question is what choices they would still have if the deal goes through. Open a delivery app after work and you can get a burrito, a bag of groceries, or bo",
+      "link": "https://imfounder.com/entrepreneurship/doordash-instacart-merger/",
+      "date": "Mon, 07 Dec 2026 10:31:21 +0000",
       "source": "IM Founder",
-      "author": "Oliver Timbrell",
-      "tags": [
-        "mlops"
-      ],
-      "min": 11
+      "author": "Renée Tomato",
+      "tags": [],
+      "min": 8
     },
     {
       "id": "csmh99",
