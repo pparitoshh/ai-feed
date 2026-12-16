@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:51:46.273Z",
+  "generatedAt": "2026-12-16T16:39:03.128Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 680",
+        "⭐ 690",
         "TypeScript"
       ],
       "min": null,
-      "stars": 680
+      "stars": 690
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,20 @@
       "min": 30
     },
     {
+      "id": "13gw0z5",
+      "type": "news",
+      "title": "OpenAI Skydive: 7 Powerful Ways It Brings JARVIS to Life",
+      "desc": "OpenAI’s revolutionary AI assistant can see your screen, control applications, and execute voice commands in real time. Is this the beginning of a world where we no longer need a keyboard and mouse? OpenAI Skydive may represent one of the most significant developments in personal computing since the",
+      "link": "https://imfounder.com/science-tech/ai/openai-skydive/",
+      "date": "Wed, 16 Dec 2026 10:41:16 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [
+        "agents"
+      ],
+      "min": 9
+    },
+    {
       "id": "1ikjxwi",
       "type": "news",
       "title": "How MrBeast Really Makes Money: His Videos Lost $80 Million. His Chocolate Didn&#8217;t.",
@@ -131,6 +145,22 @@
       "min": 8
     },
     {
+      "id": "1epj63j",
+      "type": "github",
+      "title": "priyankavergadia/fde-cookbook",
+      "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+      "link": "https://github.com/priyankavergadia/fde-cookbook",
+      "date": "2026-12-11T06:53:10Z",
+      "source": "GitHub",
+      "author": "priyankavergadia",
+      "tags": [
+        "⭐ 317",
+        "Python"
+      ],
+      "min": null,
+      "stars": 317
+    },
+    {
       "id": "wsis7j",
       "type": "news",
       "title": "December 2026 Tech News: 12 Powerful Breakthroughs and Shocking Industry Shifts",
@@ -141,22 +171,6 @@
       "author": "Taranjeet Slatch",
       "tags": [],
       "min": 16
-    },
-    {
-      "id": "1epj63j",
-      "type": "github",
-      "title": "priyankavergadia/fde-cookbook",
-      "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
-      "link": "https://github.com/priyankavergadia/fde-cookbook",
-      "date": "2026-12-11T06:53:10Z",
-      "source": "GitHub",
-      "author": "priyankavergadia",
-      "tags": [
-        "⭐ 297",
-        "Python"
-      ],
-      "min": null,
-      "stars": 297
     },
     {
       "id": "1r3r62p",
@@ -211,18 +225,6 @@
       "min": 11
     },
     {
-      "id": "f56040",
-      "type": "news",
-      "title": "Biggest Startup Failures in 2026: 10 Brutal Founder Lessons From Collapses and Pivots",
-      "desc": "Biggest startup failures 2026 are not a rumor in venture circles. They are a measurable wave. SimpleClosure, a platform that helps founders wind companies down, told Crunchbase News that it saw 2.6 times more companies close in Q1 2026 than in Q1 2025. Yet capital did not vanish. Carta reported that",
-      "link": "https://imfounder.com/entrepreneurship/biggest-startup-failures-2026/",
-      "date": "Wed, 09 Dec 2026 10:00:00 +0000",
-      "source": "IM Founder",
-      "author": "Editor",
-      "tags": [],
-      "min": 12
-    },
-    {
       "id": "16u7q0k",
       "type": "github",
       "title": "YellowLaborerMarket/Gemini-Config-Checker-",
@@ -239,16 +241,16 @@
       "stars": 255
     },
     {
-      "id": "1rnyl5x",
+      "id": "f56040",
       "type": "news",
-      "title": "15 Shocking AI Updates December 2026: NSA&#8217;s Encryption Alarm, a Deleted Cloudflare Tweet, Anthropic&#8217;s Pause, Amazon&#8217;s Ergo &#038; More",
-      "desc": "The AI updates December 2026 has delivered so far read like a stress test for the entire industry. In the first week alone, the NSA and eight tech giants urged the world to move to post-quantum encryption. A CEO deleted a post that helped shake the crypto market, and two rival labs publicly asked fo",
-      "link": "https://imfounder.com/science-tech/ai/ai-updates-december-2026/",
-      "date": "Tue, 08 Dec 2026 08:30:57 +0000",
+      "title": "Biggest Startup Failures in 2026: 10 Brutal Founder Lessons From Collapses and Pivots",
+      "desc": "Biggest startup failures 2026 are not a rumor in venture circles. They are a measurable wave. SimpleClosure, a platform that helps founders wind companies down, told Crunchbase News that it saw 2.6 times more companies close in Q1 2026 than in Q1 2025. Yet capital did not vanish. Carta reported that",
+      "link": "https://imfounder.com/entrepreneurship/biggest-startup-failures-2026/",
+      "date": "Wed, 09 Dec 2026 10:00:00 +0000",
       "source": "IM Founder",
-      "author": "Taranjeet Slatch",
+      "author": "Editor",
       "tags": [],
-      "min": 9
+      "min": 12
     },
     {
       "id": "c9376m",
@@ -283,6 +285,22 @@
       "stars": 253
     },
     {
+      "id": "18ss48h",
+      "type": "github",
+      "title": "TurtleReside/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/TurtleReside/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:04Z",
+      "source": "GitHub",
+      "author": "TurtleReside",
+      "tags": [
+        "⭐ 252",
+        "Go"
+      ],
+      "min": null,
+      "stars": 252
+    },
+    {
       "id": "1s103qp",
       "type": "github",
       "title": "WingDataVacuum/Gemini-Config-Checker-",
@@ -310,22 +328,6 @@
       "tags": [
         "⭐ 252",
         "Makefile"
-      ],
-      "min": null,
-      "stars": 252
-    },
-    {
-      "id": "18ss48h",
-      "type": "github",
-      "title": "TurtleReside/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/TurtleReside/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
-      "source": "GitHub",
-      "author": "TurtleReside",
-      "tags": [
-        "⭐ 252",
-        "Go"
       ],
       "min": null,
       "stars": 252
