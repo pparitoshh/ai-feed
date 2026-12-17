@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:39:03.128Z",
+  "generatedAt": "2026-12-17T12:17:39.592Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 690",
+        "⭐ 702",
         "TypeScript"
       ],
       "min": null,
-      "stars": 690
+      "stars": 702
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "1u2whkt",
+      "type": "news",
+      "title": "Immigrant Founders Built 59% of America&#8217;s Unicorns: 7 Shocking Truths About Building in Canada and the US",
+      "desc": "Immigrant founders built 59% of America&#8217;s privately held billion-dollar startups, according to a June 2026 analysis from the National Foundation for American Policy (NFAP). That is 455 of 775 companies, worth roughly $5.0 trillion combined. Yet the visa routes that carried these entrepreneurs ",
+      "link": "https://imfounder.com/entrepreneurship/immigrant-founders-canada-us/",
+      "date": "Thu, 17 Dec 2026 10:10:26 +0000",
+      "source": "IM Founder",
+      "author": "Neha Slatch",
+      "tags": [],
+      "min": 11
+    },
+    {
       "id": "13gw0z5",
       "type": "news",
       "title": "OpenAI Skydive: 7 Powerful Ways It Brings JARVIS to Life",
@@ -133,6 +145,22 @@
       "min": 9
     },
     {
+      "id": "1epj63j",
+      "type": "github",
+      "title": "priyankavergadia/fde-cookbook",
+      "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+      "link": "https://github.com/priyankavergadia/fde-cookbook",
+      "date": "2026-12-11T06:53:10Z",
+      "source": "GitHub",
+      "author": "priyankavergadia",
+      "tags": [
+        "⭐ 324",
+        "Python"
+      ],
+      "min": null,
+      "stars": 324
+    },
+    {
       "id": "1ikjxwi",
       "type": "news",
       "title": "How MrBeast Really Makes Money: His Videos Lost $80 Million. His Chocolate Didn&#8217;t.",
@@ -143,22 +171,6 @@
       "author": "Renée Tomato",
       "tags": [],
       "min": 8
-    },
-    {
-      "id": "1epj63j",
-      "type": "github",
-      "title": "priyankavergadia/fde-cookbook",
-      "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
-      "link": "https://github.com/priyankavergadia/fde-cookbook",
-      "date": "2026-12-11T06:53:10Z",
-      "source": "GitHub",
-      "author": "priyankavergadia",
-      "tags": [
-        "⭐ 317",
-        "Python"
-      ],
-      "min": null,
-      "stars": 317
     },
     {
       "id": "wsis7j",
@@ -211,20 +223,6 @@
       "min": 7
     },
     {
-      "id": "28pfgp",
-      "type": "news",
-      "title": "2027 Tech Predictions: 7 Powerful Bets Backed by Data and 5 Shocking Hype Traps to Doubt",
-      "desc": "2027 tech predictions are everywhere right now, and nearly all of them sound equally certain. One executive says your systems will learn to defend themselves. One investor says close to a third of online shopping will be run by software agents. A carmaker’s CEO says robots will soon do household cho",
-      "link": "https://imfounder.com/science-tech/2027-tech-predictions/",
-      "date": "Thu, 10 Dec 2026 09:10:22 +0000",
-      "source": "IM Founder",
-      "author": "Editor",
-      "tags": [
-        "agents"
-      ],
-      "min": 11
-    },
-    {
       "id": "16u7q0k",
       "type": "github",
       "title": "YellowLaborerMarket/Gemini-Config-Checker-",
@@ -241,16 +239,18 @@
       "stars": 255
     },
     {
-      "id": "f56040",
+      "id": "28pfgp",
       "type": "news",
-      "title": "Biggest Startup Failures in 2026: 10 Brutal Founder Lessons From Collapses and Pivots",
-      "desc": "Biggest startup failures 2026 are not a rumor in venture circles. They are a measurable wave. SimpleClosure, a platform that helps founders wind companies down, told Crunchbase News that it saw 2.6 times more companies close in Q1 2026 than in Q1 2025. Yet capital did not vanish. Carta reported that",
-      "link": "https://imfounder.com/entrepreneurship/biggest-startup-failures-2026/",
-      "date": "Wed, 09 Dec 2026 10:00:00 +0000",
+      "title": "2027 Tech Predictions: 7 Powerful Bets Backed by Data and 5 Shocking Hype Traps to Doubt",
+      "desc": "2027 tech predictions are everywhere right now, and nearly all of them sound equally certain. One executive says your systems will learn to defend themselves. One investor says close to a third of online shopping will be run by software agents. A carmaker’s CEO says robots will soon do household cho",
+      "link": "https://imfounder.com/science-tech/2027-tech-predictions/",
+      "date": "Thu, 10 Dec 2026 09:10:22 +0000",
       "source": "IM Founder",
       "author": "Editor",
-      "tags": [],
-      "min": 12
+      "tags": [
+        "agents"
+      ],
+      "min": 11
     },
     {
       "id": "c9376m",
@@ -285,22 +285,6 @@
       "stars": 253
     },
     {
-      "id": "18ss48h",
-      "type": "github",
-      "title": "TurtleReside/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/TurtleReside/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:04Z",
-      "source": "GitHub",
-      "author": "TurtleReside",
-      "tags": [
-        "⭐ 252",
-        "Go"
-      ],
-      "min": null,
-      "stars": 252
-    },
-    {
       "id": "1s103qp",
       "type": "github",
       "title": "WingDataVacuum/Gemini-Config-Checker-",
@@ -325,6 +309,22 @@
       "date": "2026-11-15T16:46:04Z",
       "source": "GitHub",
       "author": "TypeTyrantScheme",
+      "tags": [
+        "⭐ 252",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 252
+    },
+    {
+      "id": "2nsv0b",
+      "type": "github",
+      "title": "VortexHostFeel/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/VortexHostFeel/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:07Z",
+      "source": "GitHub",
+      "author": "VortexHostFeel",
       "tags": [
         "⭐ 252",
         "Makefile"
