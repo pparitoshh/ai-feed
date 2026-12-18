@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:17:39.592Z",
+  "generatedAt": "2026-12-18T11:56:13.187Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 702",
+        "⭐ 722",
         "TypeScript"
       ],
       "min": null,
-      "stars": 702
+      "stars": 722
     },
     {
       "id": "oesf1f",
@@ -154,11 +154,11 @@
       "source": "GitHub",
       "author": "priyankavergadia",
       "tags": [
-        "⭐ 324",
+        "⭐ 336",
         "Python"
       ],
       "min": null,
-      "stars": 324
+      "stars": 336
     },
     {
       "id": "1ikjxwi",
@@ -317,14 +317,14 @@
       "stars": 252
     },
     {
-      "id": "2nsv0b",
+      "id": "18c5ohh",
       "type": "github",
-      "title": "VortexHostFeel/Gemini-Config-Checker-",
+      "title": "Visionbeyondtrack/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/VortexHostFeel/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:07Z",
+      "link": "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:05Z",
       "source": "GitHub",
-      "author": "VortexHostFeel",
+      "author": "Visionbeyondtrack",
       "tags": [
         "⭐ 252",
         "Makefile"
