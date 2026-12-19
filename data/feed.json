@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T11:56:13.187Z",
-  "count": 24,
+  "generatedAt": "2026-12-19T11:26:51.813Z",
+  "count": 16,
   "cards": [
     {
       "id": "rm4aw5",
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 722",
+        "⭐ 737",
         "TypeScript"
       ],
       "min": null,
-      "stars": 722
+      "stars": 737
     },
     {
       "id": "oesf1f",
@@ -119,32 +119,6 @@
       "min": 30
     },
     {
-      "id": "1u2whkt",
-      "type": "news",
-      "title": "Immigrant Founders Built 59% of America&#8217;s Unicorns: 7 Shocking Truths About Building in Canada and the US",
-      "desc": "Immigrant founders built 59% of America&#8217;s privately held billion-dollar startups, according to a June 2026 analysis from the National Foundation for American Policy (NFAP). That is 455 of 775 companies, worth roughly $5.0 trillion combined. Yet the visa routes that carried these entrepreneurs ",
-      "link": "https://imfounder.com/entrepreneurship/immigrant-founders-canada-us/",
-      "date": "Thu, 17 Dec 2026 10:10:26 +0000",
-      "source": "IM Founder",
-      "author": "Neha Slatch",
-      "tags": [],
-      "min": 11
-    },
-    {
-      "id": "13gw0z5",
-      "type": "news",
-      "title": "OpenAI Skydive: 7 Powerful Ways It Brings JARVIS to Life",
-      "desc": "OpenAI’s revolutionary AI assistant can see your screen, control applications, and execute voice commands in real time. Is this the beginning of a world where we no longer need a keyboard and mouse? OpenAI Skydive may represent one of the most significant developments in personal computing since the",
-      "link": "https://imfounder.com/science-tech/ai/openai-skydive/",
-      "date": "Wed, 16 Dec 2026 10:41:16 +0000",
-      "source": "IM Founder",
-      "author": "Taranjeet Slatch",
-      "tags": [
-        "agents"
-      ],
-      "min": 9
-    },
-    {
       "id": "1epj63j",
       "type": "github",
       "title": "priyankavergadia/fde-cookbook",
@@ -154,73 +128,11 @@
       "source": "GitHub",
       "author": "priyankavergadia",
       "tags": [
-        "⭐ 336",
+        "⭐ 339",
         "Python"
       ],
       "min": null,
-      "stars": 336
-    },
-    {
-      "id": "1ikjxwi",
-      "type": "news",
-      "title": "How MrBeast Really Makes Money: His Videos Lost $80 Million. His Chocolate Didn&#8217;t.",
-      "desc": "This is how MrBeast makes money: Feastables chocolate turned a profit in 2024 while his media division, which includes YouTube and Beast Games, lost nearly $80 million. His videos help sell the chocolate, but as U.S. sales growth slows, Feastables has to give shoppers a reason to buy a second bar. I",
-      "link": "https://imfounder.com/entrepreneurship/how-mrbeast-makes-money/",
-      "date": "Tue, 15 Dec 2026 09:53:52 +0000",
-      "source": "IM Founder",
-      "author": "Renée Tomato",
-      "tags": [],
-      "min": 8
-    },
-    {
-      "id": "wsis7j",
-      "type": "news",
-      "title": "December 2026 Tech News: 12 Powerful Breakthroughs and Shocking Industry Shifts",
-      "desc": "December 2026 tech news is delivering an extraordinary combination of technological breakthroughs, corporate transformations, cybersecurity threats and investment opportunities. While the technology industry traditionally slows down toward the end of the year, December has already produced developme",
-      "link": "https://imfounder.com/science-tech/december-2026-tech-news/",
-      "date": "Mon, 14 Dec 2026 12:04:14 +0000",
-      "source": "IM Founder",
-      "author": "Taranjeet Slatch",
-      "tags": [],
-      "min": 16
-    },
-    {
-      "id": "1r3r62p",
-      "type": "news",
-      "title": "Holiday Outfit Ideas: 9 Stunning Looks for Office Parties and Networking Events",
-      "desc": "Holiday outfit ideas for office parties and networking events should accomplish more than simply making you look fashionable. The holiday season brings an exciting calendar of corporate celebrations, Christmas parties, executive dinners, startup networking events and year-end award ceremonies. While",
-      "link": "https://imfounder.com/lifestyle/holiday-outfit-ideas/",
-      "date": "Sun, 13 Dec 2026 16:06:46 +0000",
-      "source": "IM Founder",
-      "author": "Editor",
-      "tags": [],
-      "min": 15
-    },
-    {
-      "id": "10550ge",
-      "type": "news",
-      "title": "7 Scary Ways the TRACE Act Could Track AI Users",
-      "desc": "The TRACE Act could end anonymous AI downloads in the United States. Introduced on December 9, 2026, this bipartisan House bill would make sites like Hugging Face and GitHub verify who you are before you download certain powerful AI models. If you have ever pulled Qwen or DeepSeek onto your laptop w",
-      "link": "https://imfounder.com/science-tech/ai/trace-act-kyc-ai-model-downloads/",
-      "date": "Sat, 12 Dec 2026 08:59:39 +0000",
-      "source": "IM Founder",
-      "author": "Many Mcglon",
-      "tags": [],
-      "min": 10
-    },
-    {
-      "id": "pmzwga",
-      "type": "news",
-      "title": "The Bodega Rule: What USDA&#8217;s SNAP Stocking Standards Mean for Small Stores",
-      "desc": "A nationwide extension gives independent retailers more time to meet USDA’s new SNAP stocking standards. The work starts with the next distributor order and a decision about what they can afford to keep on the shelf. Under USDA’s new rule, stores that qualify for the Supplemental Nutrition Assistanc",
-      "link": "https://imfounder.com/entrepreneurship/snap-stocking-standards/",
-      "date": "Fri, 11 Dec 2026 11:36:06 +0000",
-      "source": "IM Founder",
-      "author": "Renée Tomato",
-      "tags": [
-        "distributed"
-      ],
-      "min": 7
+      "stars": 339
     },
     {
       "id": "16u7q0k",
@@ -237,20 +149,6 @@
       ],
       "min": null,
       "stars": 255
-    },
-    {
-      "id": "28pfgp",
-      "type": "news",
-      "title": "2027 Tech Predictions: 7 Powerful Bets Backed by Data and 5 Shocking Hype Traps to Doubt",
-      "desc": "2027 tech predictions are everywhere right now, and nearly all of them sound equally certain. One executive says your systems will learn to defend themselves. One investor says close to a third of online shopping will be run by software agents. A carmaker’s CEO says robots will soon do household cho",
-      "link": "https://imfounder.com/science-tech/2027-tech-predictions/",
-      "date": "Thu, 10 Dec 2026 09:10:22 +0000",
-      "source": "IM Founder",
-      "author": "Editor",
-      "tags": [
-        "agents"
-      ],
-      "min": 11
     },
     {
       "id": "c9376m",
@@ -317,14 +215,14 @@
       "stars": 252
     },
     {
-      "id": "18c5ohh",
+      "id": "2nsv0b",
       "type": "github",
-      "title": "Visionbeyondtrack/Gemini-Config-Checker-",
+      "title": "VortexHostFeel/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:05Z",
+      "link": "https://github.com/VortexHostFeel/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:07Z",
       "source": "GitHub",
-      "author": "Visionbeyondtrack",
+      "author": "VortexHostFeel",
       "tags": [
         "⭐ 252",
         "Makefile"
