@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T11:26:51.813Z",
-  "count": 16,
+  "generatedAt": "2026-12-20T11:34:55.614Z",
+  "count": 24,
   "cards": [
     {
       "id": "rm4aw5",
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 737",
+        "⭐ 757",
         "TypeScript"
       ],
       "min": null,
-      "stars": 737
+      "stars": 757
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,30 @@
       "min": 30
     },
     {
+      "id": "40l0xm",
+      "type": "news",
+      "title": "Super Sunday 2026: 7 Insane Last-Minute Holiday and Christmas Deals and Delivery Tricks",
+      "desc": "Super Sunday 2026 lands on December 20, and it may be the most useful shopping day left this season. Amazon has stretched its Super Saturday event into a two-day sale that runs December 19 and 20, and the company says deals reach up to 50% off across categories like electronics, home and kitchen. Th",
+      "link": "https://imfounder.com/lifestyle/super-sunday-2026-last-minute-christmas-deals/",
+      "date": "Sat, 19 Dec 2026 10:39:12 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [],
+      "min": 6
+    },
+    {
+      "id": "13pwqdw",
+      "type": "news",
+      "title": "Canada Digital Warning: Ottawa Says Stock Cash and Back Up Everything While Bill C-22 Widens Police Access to Your Data",
+      "desc": "The Canada digital warning landed on December 15, 2026, when Ottawa published a household checklist urging Canadians to prepare for disruptions to banking, communications, power and other essential services. One day later, Bill C-22, the Lawful Access Act, received Royal Assent. Together, the two ev",
+      "link": "https://imfounder.com/science-tech/canada-digital-warning-checklist-bill-c-22/",
+      "date": "Fri, 18 Dec 2026 13:01:44 +0000",
+      "source": "IM Founder",
+      "author": "Many Mcglon",
+      "tags": [],
+      "min": 10
+    },
+    {
       "id": "1epj63j",
       "type": "github",
       "title": "priyankavergadia/fde-cookbook",
@@ -128,11 +152,73 @@
       "source": "GitHub",
       "author": "priyankavergadia",
       "tags": [
-        "⭐ 339",
+        "⭐ 343",
         "Python"
       ],
       "min": null,
-      "stars": 339
+      "stars": 343
+    },
+    {
+      "id": "1u2whkt",
+      "type": "news",
+      "title": "Immigrant Founders Built 59% of America&#8217;s Unicorns: 7 Shocking Truths About Building in Canada and the US",
+      "desc": "Immigrant founders built 59% of America&#8217;s privately held billion-dollar startups, according to a June 2026 analysis from the National Foundation for American Policy (NFAP). That is 455 of 775 companies, worth roughly $5.0 trillion combined. Yet the visa routes that carried these entrepreneurs ",
+      "link": "https://imfounder.com/entrepreneurship/immigrant-founders-canada-us/",
+      "date": "Thu, 17 Dec 2026 10:10:26 +0000",
+      "source": "IM Founder",
+      "author": "Neha Slatch",
+      "tags": [],
+      "min": 11
+    },
+    {
+      "id": "13gw0z5",
+      "type": "news",
+      "title": "OpenAI Skydive: 7 Powerful Ways It Brings JARVIS to Life",
+      "desc": "OpenAI’s revolutionary AI assistant can see your screen, control applications, and execute voice commands in real time. Is this the beginning of a world where we no longer need a keyboard and mouse? OpenAI Skydive may represent one of the most significant developments in personal computing since the",
+      "link": "https://imfounder.com/science-tech/ai/openai-skydive/",
+      "date": "Wed, 16 Dec 2026 10:41:16 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [
+        "agents"
+      ],
+      "min": 9
+    },
+    {
+      "id": "1ikjxwi",
+      "type": "news",
+      "title": "How MrBeast Really Makes Money: His Videos Lost $80 Million. His Chocolate Didn&#8217;t.",
+      "desc": "This is how MrBeast makes money: Feastables chocolate turned a profit in 2024 while his media division, which includes YouTube and Beast Games, lost nearly $80 million. His videos help sell the chocolate, but as U.S. sales growth slows, Feastables has to give shoppers a reason to buy a second bar. I",
+      "link": "https://imfounder.com/entrepreneurship/how-mrbeast-makes-money/",
+      "date": "Tue, 15 Dec 2026 09:53:52 +0000",
+      "source": "IM Founder",
+      "author": "Renée Tomato",
+      "tags": [],
+      "min": 8
+    },
+    {
+      "id": "wsis7j",
+      "type": "news",
+      "title": "December 2026 Tech News: 12 Powerful Breakthroughs and Shocking Industry Shifts",
+      "desc": "December 2026 tech news is delivering an extraordinary combination of technological breakthroughs, corporate transformations, cybersecurity threats and investment opportunities. While the technology industry traditionally slows down toward the end of the year, December has already produced developme",
+      "link": "https://imfounder.com/science-tech/december-2026-tech-news/",
+      "date": "Mon, 14 Dec 2026 12:04:14 +0000",
+      "source": "IM Founder",
+      "author": "Taranjeet Slatch",
+      "tags": [],
+      "min": 16
+    },
+    {
+      "id": "1r3r62p",
+      "type": "news",
+      "title": "Holiday Outfit Ideas: 9 Stunning Looks for Office Parties and Networking Events",
+      "desc": "Holiday outfit ideas for office parties and networking events should accomplish more than simply making you look fashionable. The holiday season brings an exciting calendar of corporate celebrations, Christmas parties, executive dinners, startup networking events and year-end award ceremonies. While",
+      "link": "https://imfounder.com/lifestyle/holiday-outfit-ideas/",
+      "date": "Sun, 13 Dec 2026 16:06:46 +0000",
+      "source": "IM Founder",
+      "author": "Editor",
+      "tags": [],
+      "min": 15
     },
     {
       "id": "16u7q0k",
@@ -149,6 +235,18 @@
       ],
       "min": null,
       "stars": 255
+    },
+    {
+      "id": "10550ge",
+      "type": "news",
+      "title": "7 Scary Ways the TRACE Act Could Track AI Users",
+      "desc": "The TRACE Act could end anonymous AI downloads in the United States. Introduced on December 9, 2026, this bipartisan House bill would make sites like Hugging Face and GitHub verify who you are before you download certain powerful AI models. If you have ever pulled Qwen or DeepSeek onto your laptop w",
+      "link": "https://imfounder.com/science-tech/ai/trace-act-kyc-ai-model-downloads/",
+      "date": "Sat, 12 Dec 2026 08:59:39 +0000",
+      "source": "IM Founder",
+      "author": "Many Mcglon",
+      "tags": [],
+      "min": 10
     },
     {
       "id": "c9376m",
@@ -215,14 +313,14 @@
       "stars": 252
     },
     {
-      "id": "2nsv0b",
+      "id": "1q6xb1z",
       "type": "github",
-      "title": "VortexHostFeel/Gemini-Config-Checker-",
+      "title": "WindGatorRise37/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/VortexHostFeel/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:46:07Z",
+      "link": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:17Z",
       "source": "GitHub",
-      "author": "VortexHostFeel",
+      "author": "WindGatorRise37",
       "tags": [
         "⭐ 252",
         "Makefile"
