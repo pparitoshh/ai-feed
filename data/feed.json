@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:34:55.614Z",
+  "generatedAt": "2026-12-21T14:07:23.298Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 757",
+        "⭐ 767",
         "TypeScript"
       ],
       "min": null,
-      "stars": 757
+      "stars": 767
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,46 @@
       "min": 30
     },
     {
+      "id": "r1ibc6",
+      "type": "news",
+      "title": "333 Licenses, 536,000 People Who Don&#8217;t Exist: Inside the Alleged $730 Million ACA Broker Scheme",
+      "desc": "Federal prosecutors say 31 people turned stolen identities into 333 Missouri insurance broker licenses, then used them to enroll at least 536,000 fictitious people in taxpayer-subsidized Affordable Care Act plans. The Treasury paid about $730 million. The defendants allegedly kept about $9 million. ",
+      "link": "https://imfounder.com/entrepreneurship/aca-broker-fraud-scheme-730-million/",
+      "date": "Mon, 21 Dec 2026 12:21:09 +0000",
+      "source": "IM Founder",
+      "author": "Renée Tomato",
+      "tags": [],
+      "min": 8
+    },
+    {
+      "id": "dcgwh1",
+      "type": "news",
+      "title": "Winter Getaways in Canada and the US: 8 Cozy Escapes for a Real Break",
+      "desc": "Winter getaways work best when they ask almost nothing of you. There are no packed itineraries and no airport chaos, just a warm room, a lungful of cold air, and a good reason to put your phone face down. If your calendar has been relentless, a real break is not a luxury. It is maintenance. [&#8230;",
+      "link": "https://imfounder.com/lifestyle/winter-getaways-canada-us/",
+      "date": "Sun, 20 Dec 2026 12:08:43 +0000",
+      "source": "IM Founder",
+      "author": "Neha Slatch",
+      "tags": [],
+      "min": 11
+    },
+    {
+      "id": "1epj63j",
+      "type": "github",
+      "title": "priyankavergadia/fde-cookbook",
+      "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+      "link": "https://github.com/priyankavergadia/fde-cookbook",
+      "date": "2026-12-11T06:53:10Z",
+      "source": "GitHub",
+      "author": "priyankavergadia",
+      "tags": [
+        "⭐ 347",
+        "Python"
+      ],
+      "min": null,
+      "stars": 347
+    },
+    {
       "id": "40l0xm",
       "type": "news",
       "title": "Super Sunday 2026: 7 Insane Last-Minute Holiday and Christmas Deals and Delivery Tricks",
@@ -141,22 +181,6 @@
       "author": "Many Mcglon",
       "tags": [],
       "min": 10
-    },
-    {
-      "id": "1epj63j",
-      "type": "github",
-      "title": "priyankavergadia/fde-cookbook",
-      "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
-      "link": "https://github.com/priyankavergadia/fde-cookbook",
-      "date": "2026-12-11T06:53:10Z",
-      "source": "GitHub",
-      "author": "priyankavergadia",
-      "tags": [
-        "⭐ 343",
-        "Python"
-      ],
-      "min": null,
-      "stars": 343
     },
     {
       "id": "1u2whkt",
@@ -197,30 +221,6 @@
       "min": 8
     },
     {
-      "id": "wsis7j",
-      "type": "news",
-      "title": "December 2026 Tech News: 12 Powerful Breakthroughs and Shocking Industry Shifts",
-      "desc": "December 2026 tech news is delivering an extraordinary combination of technological breakthroughs, corporate transformations, cybersecurity threats and investment opportunities. While the technology industry traditionally slows down toward the end of the year, December has already produced developme",
-      "link": "https://imfounder.com/science-tech/december-2026-tech-news/",
-      "date": "Mon, 14 Dec 2026 12:04:14 +0000",
-      "source": "IM Founder",
-      "author": "Taranjeet Slatch",
-      "tags": [],
-      "min": 16
-    },
-    {
-      "id": "1r3r62p",
-      "type": "news",
-      "title": "Holiday Outfit Ideas: 9 Stunning Looks for Office Parties and Networking Events",
-      "desc": "Holiday outfit ideas for office parties and networking events should accomplish more than simply making you look fashionable. The holiday season brings an exciting calendar of corporate celebrations, Christmas parties, executive dinners, startup networking events and year-end award ceremonies. While",
-      "link": "https://imfounder.com/lifestyle/holiday-outfit-ideas/",
-      "date": "Sun, 13 Dec 2026 16:06:46 +0000",
-      "source": "IM Founder",
-      "author": "Editor",
-      "tags": [],
-      "min": 15
-    },
-    {
       "id": "16u7q0k",
       "type": "github",
       "title": "YellowLaborerMarket/Gemini-Config-Checker-",
@@ -237,16 +237,16 @@
       "stars": 255
     },
     {
-      "id": "10550ge",
+      "id": "wsis7j",
       "type": "news",
-      "title": "7 Scary Ways the TRACE Act Could Track AI Users",
-      "desc": "The TRACE Act could end anonymous AI downloads in the United States. Introduced on December 9, 2026, this bipartisan House bill would make sites like Hugging Face and GitHub verify who you are before you download certain powerful AI models. If you have ever pulled Qwen or DeepSeek onto your laptop w",
-      "link": "https://imfounder.com/science-tech/ai/trace-act-kyc-ai-model-downloads/",
-      "date": "Sat, 12 Dec 2026 08:59:39 +0000",
+      "title": "December 2026 Tech News: 12 Powerful Breakthroughs and Shocking Industry Shifts",
+      "desc": "December 2026 tech news is delivering an extraordinary combination of technological breakthroughs, corporate transformations, cybersecurity threats and investment opportunities. While the technology industry traditionally slows down toward the end of the year, December has already produced developme",
+      "link": "https://imfounder.com/science-tech/december-2026-tech-news/",
+      "date": "Mon, 14 Dec 2026 12:04:14 +0000",
       "source": "IM Founder",
-      "author": "Many Mcglon",
+      "author": "Taranjeet Slatch",
       "tags": [],
-      "min": 10
+      "min": 16
     },
     {
       "id": "c9376m",
