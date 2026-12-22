@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:07:23.298Z",
+  "generatedAt": "2026-12-22T13:25:22.867Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 767",
+        "⭐ 784",
         "TypeScript"
       ],
       "min": null,
-      "stars": 767
+      "stars": 784
     },
     {
       "id": "oesf1f",
@@ -119,6 +119,18 @@
       "min": 30
     },
     {
+      "id": "j3e30",
+      "type": "news",
+      "title": "Founder Year-End Checklist: 10 Things to Close Before December 31",
+      "desc": "This founder year-end checklist is for the person who signs the cheques, approves the payroll and gets the call when something is missed. With only a few working days left in 2026, you do not need a 60-page tax manual. You need to know what closes on December 31, what can wait and who owns [&#8230;]",
+      "link": "https://imfounder.com/entrepreneurship/founder-year-end-checklist/",
+      "date": "Tue, 22 Dec 2026 11:51:36 +0000",
+      "source": "IM Founder",
+      "author": "Neha Slatch",
+      "tags": [],
+      "min": 9
+    },
+    {
       "id": "r1ibc6",
       "type": "news",
       "title": "333 Licenses, 536,000 People Who Don&#8217;t Exist: Inside the Alleged $730 Million ACA Broker Scheme",
@@ -131,6 +143,22 @@
       "min": 8
     },
     {
+      "id": "1epj63j",
+      "type": "github",
+      "title": "priyankavergadia/fde-cookbook",
+      "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+      "link": "https://github.com/priyankavergadia/fde-cookbook",
+      "date": "2026-12-11T06:53:10Z",
+      "source": "GitHub",
+      "author": "priyankavergadia",
+      "tags": [
+        "⭐ 352",
+        "Python"
+      ],
+      "min": null,
+      "stars": 352
+    },
+    {
       "id": "dcgwh1",
       "type": "news",
       "title": "Winter Getaways in Canada and the US: 8 Cozy Escapes for a Real Break",
@@ -141,22 +169,6 @@
       "author": "Neha Slatch",
       "tags": [],
       "min": 11
-    },
-    {
-      "id": "1epj63j",
-      "type": "github",
-      "title": "priyankavergadia/fde-cookbook",
-      "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
-      "link": "https://github.com/priyankavergadia/fde-cookbook",
-      "date": "2026-12-11T06:53:10Z",
-      "source": "GitHub",
-      "author": "priyankavergadia",
-      "tags": [
-        "⭐ 347",
-        "Python"
-      ],
-      "min": null,
-      "stars": 347
     },
     {
       "id": "40l0xm",
@@ -209,18 +221,6 @@
       "min": 9
     },
     {
-      "id": "1ikjxwi",
-      "type": "news",
-      "title": "How MrBeast Really Makes Money: His Videos Lost $80 Million. His Chocolate Didn&#8217;t.",
-      "desc": "This is how MrBeast makes money: Feastables chocolate turned a profit in 2024 while his media division, which includes YouTube and Beast Games, lost nearly $80 million. His videos help sell the chocolate, but as U.S. sales growth slows, Feastables has to give shoppers a reason to buy a second bar. I",
-      "link": "https://imfounder.com/entrepreneurship/how-mrbeast-makes-money/",
-      "date": "Tue, 15 Dec 2026 09:53:52 +0000",
-      "source": "IM Founder",
-      "author": "Renée Tomato",
-      "tags": [],
-      "min": 8
-    },
-    {
       "id": "16u7q0k",
       "type": "github",
       "title": "YellowLaborerMarket/Gemini-Config-Checker-",
@@ -237,16 +237,16 @@
       "stars": 255
     },
     {
-      "id": "wsis7j",
+      "id": "1ikjxwi",
       "type": "news",
-      "title": "December 2026 Tech News: 12 Powerful Breakthroughs and Shocking Industry Shifts",
-      "desc": "December 2026 tech news is delivering an extraordinary combination of technological breakthroughs, corporate transformations, cybersecurity threats and investment opportunities. While the technology industry traditionally slows down toward the end of the year, December has already produced developme",
-      "link": "https://imfounder.com/science-tech/december-2026-tech-news/",
-      "date": "Mon, 14 Dec 2026 12:04:14 +0000",
+      "title": "How MrBeast Really Makes Money: His Videos Lost $80 Million. His Chocolate Didn&#8217;t.",
+      "desc": "This is how MrBeast makes money: Feastables chocolate turned a profit in 2024 while his media division, which includes YouTube and Beast Games, lost nearly $80 million. His videos help sell the chocolate, but as U.S. sales growth slows, Feastables has to give shoppers a reason to buy a second bar. I",
+      "link": "https://imfounder.com/entrepreneurship/how-mrbeast-makes-money/",
+      "date": "Tue, 15 Dec 2026 09:53:52 +0000",
       "source": "IM Founder",
-      "author": "Taranjeet Slatch",
+      "author": "Renée Tomato",
       "tags": [],
-      "min": 16
+      "min": 8
     },
     {
       "id": "c9376m",
