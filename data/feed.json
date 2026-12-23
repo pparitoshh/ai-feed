@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:25:22.867Z",
+  "generatedAt": "2026-12-23T13:01:41.106Z",
   "count": 24,
   "cards": [
     {
@@ -76,11 +76,11 @@
       "source": "GitHub",
       "author": "wzc520pyfm",
       "tags": [
-        "⭐ 784",
+        "⭐ 842",
         "TypeScript"
       ],
       "min": null,
-      "stars": 784
+      "stars": 842
     },
     {
       "id": "oesf1f",
@@ -152,11 +152,11 @@
       "source": "GitHub",
       "author": "priyankavergadia",
       "tags": [
-        "⭐ 352",
+        "⭐ 359",
         "Python"
       ],
       "min": null,
-      "stars": 352
+      "stars": 359
     },
     {
       "id": "dcgwh1",
@@ -230,11 +230,11 @@
       "source": "GitHub",
       "author": "YellowLaborerMarket",
       "tags": [
-        "⭐ 255",
+        "⭐ 254",
         "Makefile"
       ],
       "min": null,
-      "stars": 255
+      "stars": 254
     },
     {
       "id": "1ikjxwi",
@@ -258,43 +258,11 @@
       "source": "GitHub",
       "author": "weightcashiercupola",
       "tags": [
-        "⭐ 254",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 254
-    },
-    {
-      "id": "csmh99",
-      "type": "github",
-      "title": "WireProvostPucker/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:48:15Z",
-      "source": "GitHub",
-      "author": "WireProvostPucker",
-      "tags": [
         "⭐ 253",
         "Makefile"
       ],
       "min": null,
       "stars": 253
-    },
-    {
-      "id": "1s103qp",
-      "type": "github",
-      "title": "WingDataVacuum/Gemini-Config-Checker-",
-      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:17Z",
-      "source": "GitHub",
-      "author": "WingDataVacuum",
-      "tags": [
-        "⭐ 252",
-        "Makefile"
-      ],
-      "min": null,
-      "stars": 252
     },
     {
       "id": "15zvp90",
@@ -313,20 +281,52 @@
       "stars": 252
     },
     {
-      "id": "1q6xb1z",
+      "id": "csmh99",
       "type": "github",
-      "title": "WindGatorRise37/Gemini-Config-Checker-",
+      "title": "WireProvostPucker/Gemini-Config-Checker-",
       "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "link": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
-      "date": "2026-11-15T16:47:17Z",
+      "link": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:48:15Z",
       "source": "GitHub",
-      "author": "WindGatorRise37",
+      "author": "WireProvostPucker",
       "tags": [
         "⭐ 252",
         "Makefile"
       ],
       "min": null,
       "stars": 252
+    },
+    {
+      "id": "1s103qp",
+      "type": "github",
+      "title": "WingDataVacuum/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:47:17Z",
+      "source": "GitHub",
+      "author": "WingDataVacuum",
+      "tags": [
+        "⭐ 251",
+        "Makefile"
+      ],
+      "min": null,
+      "stars": 251
+    },
+    {
+      "id": "18ss48h",
+      "type": "github",
+      "title": "TurtleReside/Gemini-Config-Checker-",
+      "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "link": "https://github.com/TurtleReside/Gemini-Config-Checker-",
+      "date": "2026-11-15T16:46:04Z",
+      "source": "GitHub",
+      "author": "TurtleReside",
+      "tags": [
+        "⭐ 251",
+        "Go"
+      ],
+      "min": null,
+      "stars": 251
     }
   ]
 }
